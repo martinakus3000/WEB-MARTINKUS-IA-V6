@@ -1,0 +1,913 @@
+[
+    {
+        "titol": "ELIZA: el primer chatbot de la història",
+        "tema": "ELIZA",
+        "resum": "ELIZA va ser un dels primers programes d'ordinador capaços de \"conversar\" amb persones escrivint frases, i el va crear l'enginyer Joseph Weizenbaum al MIT cap a l'any 1966. El seu guió més famós es deia DOCTOR i imitava la manera de parlar d'un psicòleg: quan tu escrivies alguna cosa, ELIZA agafava paraules clau de la teva frase i te les retornava convertides en una pregunta, com ara \"Per què dius que estàs trist?\". En realitat el programa no entenia res del que escrivies; només seguia regles per detectar paraules i reorganitzar-les. Tot i això, moltes persones s'hi van enganxar i li explicaven coses íntimes, com si l'ordinador les comprengués de debò. A aquesta tendència a creure que una màquina senzilla ens entén i té sentiments se li va acabar dient \"efecte ELIZA\". El mateix Weizenbaum es va quedar sorprès i preocupat per aquesta reacció, i va dedicar bona part de la seva vida a avisar que no ens hem de refiar massa de les màquines amb els nostres sentiments.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/ELIZA",
+        "aliases": [
+            "ELIZA",
+            "el primer chatbot",
+            "programa DOCTOR",
+            "efecte ELIZA"
+        ]
+    },
+    {
+        "titol": "Alan Turing i el test de Turing",
+        "tema": "Alan Turing",
+        "resum": "Alan Turing va ser un matemàtic britànic considerat un dels pares de la informàtica. Cap als anys 30 va imaginar la \"màquina de Turing\", una idea teòrica que ajuda a entendre què pot fer un ordinador i com funciona el càlcul automàtic. Durant la Segona Guerra Mundial va treballar a Bletchley Park, on el seu equip va aconseguir desxifrar els missatges secrets de la màquina alemanya Enigma, una feina que va ser molt important per als aliats. L'any 1950 va proposar el famós test de Turing: una prova en què una persona conversa per escrit amb algú que no veu i ha d'endevinar si parla amb una màquina o amb un humà; si no ho pot distingir, es diu que la màquina ha passat el test. Aquesta idea encara s'utilitza avui quan es parla d'intel·ligència artificial i de fins a quin punt una màquina pot semblar humana. La seva vida va acabar de manera trista el 1954, en una època en què va patir un tracte molt injust per ser homosexual, alguna cosa que dècades després el govern britànic va reconèixer com un error. Avui Turing és recordat com una figura clau de la ciència del segle XX.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Alan_Turing",
+        "aliases": [
+            "Turing",
+            "test de Turing",
+            "màquina de Turing",
+            "pare de la informàtica"
+        ]
+    },
+    {
+        "titol": "La història de la intel·ligència artificial",
+        "tema": "Història de la IA",
+        "resum": "La intel·ligència artificial (IA) és la branca de la informàtica que busca que les màquines facin tasques que normalment necessiten intel·ligència humana, com aprendre, raonar o reconèixer imatges. El nom \"intel·ligència artificial\" va néixer l'any 1956 en una trobada de científics a la universitat de Dartmouth, als Estats Units, on es va proposar estudiar si una màquina podia pensar. Als anys següents hi va haver èpoques de molt optimisme, en què la gent creia que aviat es resoldria tot, però els resultats van quedar molt lluny de les promeses. Per això van arribar els anomenats \"hiverns de la IA\", períodes en què es va perdre l'interès i els diners per investigar perquè els avenços eren lents. Des de fa pocs anys la IA viu un gran auge, sobretot gràcies a la combinació de moltes dades disponibles a internet i a ordinadors molt potents capaços de processar-les. Avui la trobem en coses quotidianes com els traductors automàtics, les recomanacions de vídeos o els assistents de veu i de text. Tot i els avenços, els experts recorden que encara hi ha molts reptes oberts, tant tècnics com ètics.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Intel%C2%B7lig%C3%A8ncia_artificial",
+        "aliases": [
+            "IA",
+            "AI",
+            "intel·ligència artificial",
+            "història de la IA"
+        ]
+    },
+    {
+        "titol": "Què és una xarxa neuronal artificial",
+        "tema": "Xarxes neuronals",
+        "resum": "Una xarxa neuronal artificial és un tipus de programa informàtic inspirat, de manera molt simplificada, en com funcionen les neurones del nostre cervell. Està formada per moltes unitats anomenades neurones artificials, que s'organitzen en capes connectades les unes amb les altres. Cada connexió té un valor numèric anomenat pes, que indica quina importància es dóna a la informació que hi passa. Quan la xarxa rep dades a la primera capa, els números van avançant de capa en capa fins a donar un resultat a la sortida, com ara reconèixer què apareix en una foto. El que fa que la xarxa \"aprengui\" és que, a partir de molts exemples, va ajustant a poc a poc aquests pesos perquè els seus errors siguin cada cop més petits. Així, després d'entrenar-se amb moltes dades, pot fer prediccions o classificacions sobre informació nova que no havia vist abans. Les xarxes neuronals són la base de moltes tecnologies actuals d'intel·ligència artificial, com els assistents de veu o els traductors automàtics.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Xarxa_neuronal_artificial",
+        "aliases": [
+            "xarxes neuronals",
+            "les xarxes neuronals",
+            "xarxa neuronal",
+            "neural network",
+            "xarxa de neurones"
+        ]
+    },
+    {
+        "titol": "Què és l'aprenentatge automàtic?",
+        "tema": "Aprenentatge automàtic",
+        "resum": "L'aprenentatge automàtic (en anglès, machine learning) és una branca de la intel·ligència artificial que fa que els ordinadors aprenguin a fer una tasca a partir d'exemples i dades, en comptes que una persona els hagi d'escriure totes les regles a mà. Per exemple, si vols que un programa distingeixi fotos de gats i de gossos, en lloc d'explicar-li com és cada animal, li ensenyes moltes imatges ja etiquetades i ell sol va trobant els patrons que les diferencien. A aquest cas, en què les dades porten la resposta correcta, se'n diu aprenentatge supervisat, i serveix per classificar coses o fer prediccions. Quan les dades no porten cap etiqueta i la màquina ha de descobrir tota sola grups o semblances, parlem d'aprenentatge no supervisat. Com més dades de bona qualitat tingui per entrenar-se, normalment millor funciona, encara que també pot equivocar-se o aprendre els errors i prejudicis que hi hagi a les dades. Avui l'aprenentatge automàtic és darrere de moltes coses que fas servir cada dia, com les recomanacions de vídeos, els filtres de correu brossa o els assistents de veu.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Aprenentatge_autom%C3%A0tic",
+        "aliases": [
+            "machine learning",
+            "ML",
+            "aprenentatge de màquines",
+            "IA que aprèn"
+        ]
+    },
+    {
+        "titol": "L'aprenentatge profund explicat",
+        "tema": "Aprenentatge profund",
+        "resum": "L'aprenentatge profund, o deep learning en anglès, és una part de la intel·ligència artificial que fa servir xarxes neuronals artificials, uns programes inspirats de manera molt simplificada en com funcionen les neurones del nostre cervell. El que el fa \"profund\" és que aquestes xarxes tenen moltes capes de neurones connectades una darrere l'altra: la informació hi va passant capa per capa i cada capa aprèn a detectar coses cada cop més complicades. En comptes de programar regles a mà, ensenyem la xarxa mostrant-li molts exemples, i ella va ajustant sola els seus paràmetres fins que encerta. Per això funciona molt bé amb imatges, veu i text: pot reconèixer cares en una foto, entendre el que dius al mòbil o traduir frases d'un idioma a un altre. El gran inconvenient és que necessita moltíssimes dades per entrenar-se i molta potència de càlcul, sovint amb ordinadors especials. Tecnologies que fas servir cada dia, com els assistents de veu o els filtres de fotos, es basen en aquesta tècnica.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Aprenentatge_profund",
+        "aliases": [
+            "deep learning",
+            "xarxes neuronals profundes",
+            "aprenentatge profund",
+            "DL"
+        ]
+    },
+    {
+        "titol": "Com funcionen ChatGPT i els models de llenguatge",
+        "tema": "Models de llenguatge",
+        "resum": "ChatGPT és un exemple de model de llenguatge, un programa d'intel·ligència artificial entrenat amb enormes quantitats de text tret d'internet, llibres i articles. A partir de tot aquest text, el model aprèn quines paraules acostumen a anar juntes i, quan li escrius alguna cosa, va calculant quina és la paraula següent més probable, una darrere l'altra, fins a formar frases i respostes que sonen coherents i naturals. Per fer-ho fa servir una mena de xarxa amb milions o milers de milions de \"paràmetres\" que va ajustant durant l'entrenament perquè les seves prediccions s'assemblin al text humà. Tot i que sembla que entengui i raoni, en realitat no \"pensa\" ni té consciència ni sap de veritat què diu: bàsicament endevina text basant-se en patrons estadístics. Per això de vegades es pot equivocar o inventar-se dades amb molta seguretat, una cosa que es coneix com a \"al·lucinacions\". És una eina molt útil per escriure, resumir o donar idees, però sempre convé comprovar la informació important en fonts fiables.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Model_de_llenguatge_gran",
+        "aliases": [
+            "ChatGPT",
+            "IA generativa",
+            "LLM",
+            "intel·ligència artificial"
+        ]
+    },
+    {
+        "titol": "Per què la IA s'equivoca",
+        "tema": "Errors de la IA",
+        "resum": "La intel·ligència artificial, com els xatbots que escriuen text, aprèn a partir d'una quantitat enorme de dades treta sobretot d'internet, i tot el que sap depèn d'aquestes dades. Si la informació amb què s'entrena conté errors o idees injustes sobre certs grups de persones, la IA pot copiar aquests biaixos i donar respostes esbiaixades sense adonar-se'n. A més, aquests programes no entenen el món com nosaltres: funcionen calculant quina paraula és més probable que vagi després de l'altra, així que de vegades s'inventa coses que sonen molt segures però que són falses. Aquests invents es coneixen com a al·lucinacions, i poden incloure dades, noms o fonts que no existeixen. Per això no t'has de creure a cegues el que diu una IA, encara que ho expliqui amb molta confiança. El millor és contrastar sempre la informació important amb fonts fiables, com llibres, webs oficials o persones expertes. Així aprofites la IA com una eina útil sense deixar que els seus errors et despistin.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Intel·ligència_artificial",
+        "aliases": [
+            "biaixos de la IA",
+            "al·lucinacions de la IA",
+            "errors dels xatbots",
+            "errors de la intel·ligència artificial"
+        ]
+    },
+    {
+        "titol": "IA de regles vs IA que aprèn",
+        "tema": "Tipus d'IA",
+        "resum": "Hi ha dues grans maneres de fer que una màquina sembli intel·ligent. La primera són els sistemes basats en regles: programadors humans escriuen instruccions del tipus \"si l'usuari diu això, respon allò\" i busquen paraules clau. Un exemple clàssic és ELIZA, un programa dels anys seixanta que imitava un psicòleg reformulant les frases de l'usuari en forma de pregunta, encara que en realitat no entenia res. La segona manera són les xarxes neuronals, que no segueixen regles escrites a mà sinó que aprenen tots sols a partir de molts exemples i dades, ajustant-se fins a trobar patrons. Els sistemes de regles són clars, ràpids i fàcils d'entendre, però es trenquen quan apareix una situació que ningú havia previst. Els sistemes que aprenen són molt més flexibles i potents amb tasques complicades com reconèixer imatges o veu, però necessiten moltíssimes dades, gasten molta energia i de vegades és difícil saber per què han pres una decisió.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Intel%C2%B7lig%C3%A8ncia_artificial",
+        "aliases": [
+            "IA simbòlica vs aprenentatge automàtic",
+            "Sistemes experts contra xarxes neuronals",
+            "Regles vs machine learning",
+            "ELIZA vs IA moderna"
+        ]
+    },
+    {
+        "titol": "La visió per computador: ensenyar a veure les màquines",
+        "tema": "Visió per computador",
+        "resum": "La visió per computador és la branca de la intel·ligència artificial que busca que els ordinadors \"entenguin\" imatges i vídeos, és a dir, que reconeguin què hi apareix. Per a un ordinador, una foto només és una graella de píxels amb números que representen colors, així que cal programar-lo perquè trobi patrons i digui si això és una cara, un cotxe o un gos. Avui en dia això es fa sobretot amb xarxes neuronals, uns sistemes que aprenen a partir de moltíssims exemples: si els ensenyes milers de fotos de gats, acaben sabent identificar un gat que no havien vist mai. Ho fas servir més del que penses: quan el mòbil et desbloqueja reconeixent la teva cara, quan la càmera marca on són les persones per enfocar, o quan una app tradueix un cartell apuntant-hi. També és clau en cotxes que ajuden a conduir, perquè detecten vianants, semàfors i senyals, i en medicina, on ajuda els metges a analitzar radiografies. Tot i això, no és perfecta: a vegades s'equivoca o té biaixos segons les imatges amb què ha après, i per això planteja debats sobre la privadesa, sobretot quan s'usa per reconèixer cares.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Visi%C3%B3_per_computador",
+        "aliases": [
+            "Visió artificial",
+            "Computer vision",
+            "Reconeixement d'imatges",
+            "Visió per ordinador"
+        ]
+    },
+    {
+        "titol": "Els robots i la robòtica",
+        "tema": "Robòtica",
+        "resum": "Un robot és una màquina programable capaç de fer tasques de manera automàtica, normalment gràcies a sensors que li permeten percebre l'entorn, motors que li donen moviment i un programa o ordinador que decideix què ha de fer. La robòtica és la branca de la tecnologia que dissenya, construeix i programa aquestes màquines, i combina coneixements de mecànica, electrònica i informàtica. Hi ha robots de molts tipus: els industrials munten cotxes i mouen peces a les fàbriques amb gran precisió, els domèstics i de servei netegen el terra o ajuden la gent, i els exploradors arriben a llocs perillosos o llunyans com els fons marins o la superfície de Mart. Els sensors són clau perquè el robot \"noti\" el que té al voltant, per exemple la distància, la llum o la temperatura, i els motors transformen aquesta informació en moviment. Cada vegada més robots fan servir intel·ligència artificial, que els permet aprendre de les dades i prendre decisions en situacions noves en comptes de limitar-se a repetir ordres fixes. Tot i això, la majoria de robots actuals estan pensats per a tasques concretes i encara estan molt lluny dels robots humans i superintel·ligents que apareixen a les pel·lícules.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Robòtica",
+        "aliases": [
+            "Robots",
+            "Robòtica",
+            "Màquines programables",
+            "Robots i IA"
+        ]
+    },
+    {
+        "titol": "La intel·ligència artificial avui: usos i riscos",
+        "tema": "IA: usos i riscos",
+        "resum": "La intel·ligència artificial (IA) és la tecnologia que permet que les màquines facin tasques que normalment necessiten intel·ligència humana, com entendre el llenguatge o reconèixer imatges. Avui la fem servir cada dia: assistents de veu i xatbots que responen preguntes, traductors automàtics, eines que ajuden els metges a detectar malalties en proves mèdiques i, encara en proves, cotxes que es condueixen sols. Aquests usos poden estalviar temps i ajudar molta gent, però també tenen riscos importants. Un és la privadesa, perquè molts sistemes recullen i analitzen grans quantitats de dades personals. Un altre és l'impacte en el món laboral, ja que la IA pot automatitzar feines i obligar a aprendre noves habilitats. També preocupa la desinformació i els deepfakes, que són vídeos, fotos o àudios falsos creats amb IA que semblen reals i poden enganyar la gent. Per això és clau usar aquestes eines amb sentit crític, comprovar la informació i protegir les nostres dades.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Intel%C2%B7lig%C3%A8ncia_artificial",
+        "aliases": [
+            "IA",
+            "intel·ligència artificial",
+            "AI",
+            "machine learning"
+        ]
+    },
+    {
+        "titol": "Els continents de la Terra",
+        "tema": "Continents",
+        "resum": "Els continents són les grans extensions de terra que hi ha al planeta, separades majoritàriament pels oceans. Habitualment se'n compten sis o set, segons el model que es faci servir: Àsia, Àfrica, Amèrica del Nord, Amèrica del Sud, l'Antàrtida, Europa i Oceania (a vegades Europa i Àsia es consideren un sol continent, Euràsia, i les dues Amèriques es poden ajuntar en una de sola). Àsia és, de molt, el més gran de tots i també el més poblat, amb una bona part de la població mundial. Àfrica és el segon més gran, i l'Antàrtida, situada al pol sud, està gairebé tota coberta de gel i pràcticament no hi viu ningú de manera permanent. Oceania és el més petit i està format sobretot per Austràlia i moltes illes repartides per l'oceà Pacífic. Tots els continents formen part de plaques que es mouen molt a poc a poc al llarg de milions d'anys, de manera que el mapa de la Terra ha anat canviant amb el temps i seguirà canviant en el futur.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Continent",
+        "aliases": [
+            "continents",
+            "les parts del món",
+            "masses de terra",
+            "Àsia, Àfrica, Amèrica..."
+        ]
+    },
+    {
+        "titol": "Els cinc oceans de la Terra",
+        "tema": "Oceans de la Terra",
+        "resum": "Els oceans són les grans masses d'aigua salada que cobreixen la major part de la superfície del nostre planeta: al voltant del 70 per cent. Encara que sovint parlem \"del mar\" com una sola cosa, hi ha cinc oceans connectats entre ells: el Pacífic, l'Atlàntic, l'Índic, l'Antàrtic (que envolta l'Antàrtida) i l'Àrtic (a la zona del pol nord). El Pacífic és, de molt, el més gran i profund de tots, mentre que l'Àrtic és el més petit i el més fred, sovint cobert de gel. Els oceans són clau per a la vida: produeixen bona part de l'oxigen que respirem, regulen el clima i la temperatura de la Terra i són la llar de milions d'espècies, des de plàncton diminut fins a les balenes. També influeixen en el temps que fa amb els corrents marins, que mouen aigua calenta i freda per tot el món. Avui dia s'enfronten a problemes greus com la contaminació, sobretot pels plàstics, i l'escalfament global.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Oce%C3%A0",
+        "aliases": [
+            "oceans",
+            "els oceans",
+            "els 5 oceans",
+            "els mars del món"
+        ]
+    },
+    {
+        "titol": "La tectònica de plaques",
+        "tema": "Tectònica de plaques",
+        "resum": "La capa més externa de la Terra, anomenada litosfera, no és una closca sencera, sinó que està trencada en grans peces rígides que es diuen plaques tectòniques. Aquestes plaques suren sobre una capa interior més calenta i tova del mantell i es mouen molt lentament, només uns pocs centímetres l'any, més o menys com creixen les ungles. Tot i que sembla poc, al llarg de milions d'anys aquest moviment ha canviat la posició dels continents i seguirà fent-ho. Allà on dues plaques xoquen, es freguen o se separen passen coses importants: quan dues plaques topen poden plegar el terreny i formar grans serralades de muntanyes. Els terratrèmols es produeixen quan les plaques queden encallades i de cop alliberen l'energia acumulada, fent tremolar el terra. A les vores de moltes plaques també hi ha volcans, perquè el material calent de l'interior troba camins per sortir cap a la superfície. Per això la majoria de terratrèmols i volcans del món es concentren en unes zones concretes, just on es troben les vores de les plaques.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Tect%C3%B2nica_de_plaques",
+        "aliases": [
+            "Plaques tectòniques",
+            "Deriva continental",
+            "Moviment de les plaques",
+            "Plaques de la Terra"
+        ]
+    },
+    {
+        "titol": "Els volcans: finestres a l'interior de la Terra",
+        "tema": "Volcans",
+        "resum": "Un volcà és una obertura de l'escorça terrestre per on surten a la superfície materials de l'interior de la Terra, sobretot roca fosa (anomenada magma quan és a dins i lava quan ja ha sortit), però també gasos i cendres. Un volcà típic té una cambra magmàtica al fons, una xemeneia per on puja el magma i un cràter a la part de dalt per on surt tot durant l'erupció. N'hi ha de diferents tipus segons la seva forma i la manera d'esclatar: per exemple, els volcans en escut són amples i de pendents suaus, mentre que els estratovolcans són alts i en forma de con. La majoria de volcans es troben als límits de les plaques tectòniques, les grans peces en què està dividida la capa exterior de la Terra, perquè quan aquestes plaques xoquen o se separen el magma troba camins per pujar. Un cas especial és el Cinturó de Foc del Pacífic, una zona al voltant de l'oceà Pacífic on hi ha moltíssims volcans i terratrèmols. A Catalunya també tenim volcans, com els de la zona de la Garrotxa, encara que avui dia estan apagats o inactius.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Volc%C3%A0",
+        "aliases": [
+            "Volcans",
+            "Erupcions volcàniques",
+            "Vulcanisme",
+            "Muntanyes de foc"
+        ]
+    },
+    {
+        "titol": "Les grans serralades del món",
+        "tema": "Serralades del món",
+        "resum": "Una serralada és un conjunt de muntanyes unides que sovint formen una línia llarga sobre el territori. La més alta del planeta és l'Himàlaia, a Àsia, on hi ha l'Everest, el cim més alt del món, que supera els 8.800 metres. A Amèrica del Sud trobem la serralada dels Andes, considerada la més llarga del món emergit, ja que recorre la costa oest del continent al llarg de milers de quilòmetres. A Europa destaquen els Alps, una serralada amb cims que passen dels 4.000 metres i molt coneguda per l'esquí i l'excursionisme. Aquí, més a prop nostre, els Pirineus fan de frontera natural entre la península Ibèrica i la resta d'Europa, separant Catalunya i Espanya de França. La majoria d'aquestes serralades es van formar al llarg de milions d'anys pel xoc entre les grans plaques de l'escorça terrestre, que va empènyer el terreny cap amunt. Avui són llocs molt importants per a la natura, perquè acullen rius, glaceres i molts animals i plantes que no viuen enlloc més.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Serralada",
+        "aliases": [
+            "Muntanyes del món",
+            "Cadenes muntanyoses",
+            "Serralades importants",
+            "Grans muntanyes"
+        ]
+    },
+    {
+        "titol": "Els rius més llargs del món",
+        "tema": "Rius més llargs",
+        "resum": "Els dos rius més llargs del món són el Nil, a l'Àfrica, i l'Amazones, a l'Amèrica del Sud, tots dos amb una longitud d'uns 6.600 a 7.000 quilòmetres. Durant molts anys s'ha considerat que el Nil era el riu més llarg, però alguns estudis defensen que l'Amazones podria superar-lo; el debat continua obert perquè mesurar exactament on neix i on acaba un riu és molt complicat. Tot i això, l'Amazones és, sens dubte, el riu amb més cabal del planeta: transporta moltíssima més aigua que qualsevol altre. Els rius són fonamentals per a la vida, perquè ens proporcionen aigua dolça per beure, per regar els camps i per a la indústria. A més, al llarg de la història moltes ciutats i civilitzacions importants van néixer a les seves vores, com l'antic Egipte vora el Nil. També són la llar d'una gran quantitat d'animals i plantes, i per això protegir-los és tan important.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Riu",
+        "aliases": [
+            "rius llargs",
+            "el Nil i l'Amazones",
+            "els grans rius del món",
+            "rius més importants"
+        ]
+    },
+    {
+        "titol": "Els deserts: les zones més seques de la Terra",
+        "tema": "Els deserts",
+        "resum": "Un desert és una regió on plou molt poc, normalment menys de 250 mil·límetres l'any, de manera que hi viuen poques plantes i animals, tots molt adaptats a la falta d'aigua. Encara que solem imaginar-nos sorra i calor, no tots els deserts són calents: n'hi ha de càlids i també de freds. El desert càlid més gran del món és el Sàhara, al nord d'Àfrica, on de dia pot fer molta calor però de nit la temperatura baixa molt. En canvi, l'Antàrtida es considera el desert més gran de la Terra i és un desert fred i glaçat, perquè gairebé no hi cauen precipitacions. Els éssers vius que hi habiten tenen trucs per sobreviure, com guardar aigua, sortir només de nit o tenir arrels molt llargues. Els deserts ocupen una part important de la superfície del planeta i, en algunes zones, l'activitat humana i el canvi climàtic poden fer que creixin, un procés anomenat desertificació.",
+        "font": "Viquipèdia (Wikipedia en català)",
+        "url": "https://ca.wikipedia.org/wiki/Desert",
+        "aliases": [
+            "deserts",
+            "zones desèrtiques",
+            "el Sàhara",
+            "deserts càlids i freds"
+        ]
+    },
+    {
+        "titol": "Els climes de la Terra",
+        "tema": "Climes de la Terra",
+        "resum": "El clima és el conjunt de condicions del temps (temperatura, pluja, vent...) que es repeteixen any rere any en una zona. A la Terra hi ha grans tipus de climes que normalment es divideixen en clima tropical (càlid tot l'any, prop de l'equador), clima sec o desèrtic (amb molt poca pluja), clima temperat (com el de bona part de Catalunya, amb estacions ben marcades), clima continental (estius calorosos i hiverns molt freds, lluny del mar) i clima polar (molt fred, a prop dels pols). El factor més important que els explica és la latitud: com més a prop de l'equador, més directes arriben els raigs del Sol i més calor fa, mentre que cap als pols el Sol arriba molt inclinat i fa fred. La proximitat al mar també hi influeix molt, perquè l'aigua escalfa i es refreda a poc a poc i suavitza les temperatures, de manera que les zones costaneres tenen hiverns i estius menys extrems que les de l'interior. Altres factors, com l'altitud de les muntanyes o els corrents marins, també poden canviar el clima d'un lloc.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Clima",
+        "aliases": [
+            "Tipus de clima",
+            "Zones climàtiques",
+            "Climes del món",
+            "Clima i latitud"
+        ]
+    },
+    {
+        "titol": "Els biomes del món",
+        "tema": "Biomes",
+        "resum": "Un bioma és una gran zona del planeta amb un clima propi i unes plantes i animals adaptats a viure-hi. La selva tropical, que es troba prop de l'equador, és molt calorosa i plujosa, té una vegetació densíssima i és el bioma amb més varietat d'éssers vius, com micos, granotes i milers d'insectes. La sabana és una plana amb herba i arbres dispersos, típica d'Àfrica, on viuen lleons, elefants i zebres. El desert és molt sec i hi sobreviuen plantes com els cactus i animals adaptats a la falta d'aigua, com camells i alguns rèptils. Els boscos temperats tenen quatre estacions marcades i arbres de fulla caduca com roures i faigs, mentre que la taigà és un bosc fred d'avets i pins on viuen óssos i llops. La tundra, encara més freda i situada a prop dels pols, gairebé no té arbres i el seu sòl sovint està glaçat, però hi resisteixen líquens, molses i animals com el ren. Cada bioma és un equilibri delicat, i el canvi climàtic i l'activitat humana en poden alterar la flora i la fauna.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bioma",
+        "aliases": [
+            "Grans ecosistemes",
+            "Ecosistemes del món",
+            "Zones climàtiques i vida",
+            "Biomes terrestres"
+        ]
+    },
+    {
+        "titol": "Europa: el continent dels mil països",
+        "tema": "Europa",
+        "resum": "Europa és un dels continents més petits del món per superfície, però un dels més poblats: hi viuen prop de 740 milions de persones. Tot i la seva mida, està dividit en una cinquantena de països, des de grans estats com Alemanya, França o Espanya fins a microestats minúsculs com Andorra, Mònaco o el Vaticà. Moltes nacions europees formen part de la Unió Europea, una associació que comparteix lleis, un mercat comú i, en bona part dels seus membres, una moneda única: l'euro. El relleu del continent és molt variat, amb serralades importants com els Alps i els Pirineus i grans planes al centre i a l'est. També el creuen rius llargs i cabalosos, com el Danubi, el Rin o el Volga, que han servit de vies de comerç i comunicació durant segles. Aquesta barreja de molts pobles, llengües i cultures en un espai relativament petit és una de les coses que fan Europa tan diversa i interessant.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Europa",
+        "aliases": [
+            "Continent europeu",
+            "Vell Continent",
+            "UE",
+            "Unió Europea"
+        ]
+    },
+    {
+        "titol": "La geografia d'Espanya",
+        "tema": "Geografia d'Espanya",
+        "resum": "Espanya ocupa la major part de la península Ibèrica, al sud-oest d'Europa, i la comparteix sobretot amb Portugal. Als Pirineus, entre Espanya i França, hi ha també un microestat molt petit, Andorra. A més del territori peninsular, també formen part d'Espanya les illes Balears, al mar Mediterrani, i les illes Canàries, situades a l'oceà Atlàntic, prop de la costa d'Àfrica. El país s'organitza en disset comunitats autònomes i dues ciutats autònomes (Ceuta i Melilla), cadascuna amb el seu propi govern per gestionar molts assumptes. Al centre de la península hi ha la Meseta, una gran altiplanura elevada que ocupa bona part del territori. Al seu voltant i travessant-la hi ha diverses serralades, com els Pirineus, que fan de frontera natural amb França al nord. Per la península hi corren rius importants com l'Ebre, que desemboca al Mediterrani, i altres com el Tajo, el Duero o el Guadalquivir, que ho fan a l'Atlàntic. Aquesta varietat de muntanyes, planes, illes i costes fa que Espanya tingui paisatges i climes molt diferents.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Geografia_d%27Espanya",
+        "aliases": [
+            "Geografia espanyola",
+            "Relleu d'Espanya",
+            "Territori d'Espanya",
+            "Mapa d'Espanya"
+        ]
+    },
+    {
+        "titol": "La geografia de Catalunya",
+        "tema": "Geografia de Catalunya",
+        "resum": "Catalunya és un territori situat al nord-est de la península Ibèrica, a Espanya, i té una bona part de costa banyada pel mar Mediterrani. Al nord limita amb França i Andorra a través dels Pirineus, una serralada de muntanyes molt altes on neva a l'hivern, i cap al sud i l'interior el relleu va baixant fins a planes i serres més baixes. El paisatge és molt variat: hi trobem alta muntanya, valls, plans i una franja de litoral amb platges i cales. Hi passen rius importants com el Ter, al nord, el Llobregat, que arriba al mar prop de Barcelona, i l'Ebre, que és el riu més cabalós i forma un gran delta abans de desembocar al sud. Per organitzar-se, Catalunya es divideix en comarques, que són agrupacions de municipis veïns amb una capital cadascuna. La seva capital és Barcelona, la ciutat més gran i poblada, situada a la costa mediterrània. Tot plegat fa que en poca distància es pugui passar de la neu dels Pirineus a les platges de la Mediterrània.",
+        "font": "Viquipèdia (Wikipedia en català)",
+        "url": "https://ca.wikipedia.org/wiki/Geografia_de_Catalunya",
+        "aliases": [
+            "Geografia catalana",
+            "El relleu de Catalunya",
+            "Territori de Catalunya",
+            "Comarques i rius de Catalunya"
+        ]
+    },
+    {
+        "titol": "Latitud, longitud i coordenades: localitzar qualsevol lloc",
+        "tema": "Coordenades geogràfiques",
+        "resum": "Per poder dir exactament on és un lloc a la Terra, els mapes fan servir unes línies imaginàries que dibuixem damunt del planeta: els paral·lels i els meridians. Els paral·lels són cercles horitzontals; el més gran és l'equador, que divideix la Terra en dos hemisferis, el nord i el sud. Els meridians són semicercles que van de pol a pol, i el de referència és el meridià de Greenwich, que passa per un observatori situat a la ciutat de Londres. La latitud ens diu com de lluny estem cap al nord o cap al sud de l'equador, i la longitud com de lluny estem cap a l'est o cap a l'oest del meridià de Greenwich. Totes dues es mesuren en graus (de 0 a 90 per a la latitud i de 0 a 180 per a la longitud) i sovint també en minuts i segons. Combinant un valor de latitud i un de longitud obtenim les coordenades, una mena d'adreça que permet localitzar qualsevol punt del món, i és el mateix sistema que fan servir el GPS i les aplicacions de mapes del mòbil.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Coordenades_geogr%C3%A0fiques",
+        "aliases": [
+            "Coordenades geogràfiques",
+            "Paral·lels i meridians",
+            "Latitud i longitud",
+            "Equador i Greenwich"
+        ]
+    },
+    {
+        "titol": "Els pols i el canvi climàtic",
+        "tema": "Pols i clima",
+        "resum": "Els dos pols de la Terra són molt diferents: l'Àrtic, al nord, és bàsicament un oceà cobert de gel flotant, mentre que l'Antàrtida, al sud, és un continent amb una capa de gel molt gruixuda al damunt. Per culpa de l'escalfament global, provocat sobretot per les emissions de gasos com el diòxid de carboni, les temperatures pugen i el gel d'aquestes zones es va fonent. Als pols la temperatura ha augmentat més de pressa que a la mitjana del planeta, i això fa que cada vegada hi hagi menys gel marí i que les grans masses de gel de Groenlàndia i l'Antàrtida perdin volum. Quan es fon el gel que hi ha sobre terra ferma, l'aigua va a parar al mar i fa pujar el nivell de l'oceà, cosa que amenaça moltes ciutats i illes de la costa. A més, el gel blanc reflecteix la llum del Sol; quan desapareix, el mar fosc absorbeix més calor i l'escalfament encara s'accelera més. Aquests canvis també afecten animals com els óssos polars o els pingüins, que depenen del gel per viure i caçar. Reduir les emissions i fer servir energies netes és clau per frenar aquest procés.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Escalfament_global",
+        "aliases": [
+            "Desglaç dels pols",
+            "Àrtic i Antàrtida",
+            "Fosa del gel polar",
+            "Escalfament global als pols"
+        ]
+    },
+    {
+        "titol": "Els països més poblats del món",
+        "tema": "Països poblats",
+        "resum": "Al món hi viuen més de 8.000 milions de persones, però no estan repartides de manera igual: alguns països en concentren moltíssimes. Els dos més poblats són l'Índia i la Xina, que tenen, cadascun, més de 1.400 milions d'habitants i, junts, sumen al voltant d'una tercera part de tota la humanitat. Durant molts anys la Xina va ser el país amb més gent, però fa poc l'Índia l'ha superada i ara és la més poblada del món. Després d'aquests dos gegants ve un grup de països molt poblats com els Estats Units, Indonèsia, el Pakistan, Nigèria o el Brasil, encara que amb xifres bastant més baixes. Tenir molta població no vol dir ser un país molt gran de superfície: per exemple, l'Índia és força més petita que altres països però hi viu moltíssima gent, així que està molt densament poblada. Aquestes dades van canviant amb el temps, perquè la població creix més de pressa en uns llocs que en altres, sobretot a l'Àfrica.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Llista_de_pa%C3%AFsos_per_poblaci%C3%B3",
+        "aliases": [
+            "Països amb més habitants",
+            "Població mundial per països",
+            "Rànquing de població",
+            "Quins països tenen més gent"
+        ]
+    },
+    {
+        "titol": "Com llegir un mapa",
+        "tema": "Lectura de mapes",
+        "resum": "Un mapa és una representació reduïda d'un territori, i per entendre'l cal fixar-se en uns quants elements clau. L'escala et diu quant es redueix la realitat: per exemple, una escala 1:50.000 vol dir que un centímetre del mapa equival a 50.000 centímetres reals, és a dir, mig quilòmetre. La llegenda és la taula que explica què signifiquen els símbols i els colors, com ara carreteres, rius, boscos o ciutats, així que sempre val la pena mirar-la primer. Per orientar-te s'utilitzen els punts cardinals (nord, sud, est i oest), i normalment la part de dalt del mapa correspon al nord. Les coordenades, basades en la latitud i la longitud, permeten indicar la posició exacta de qualsevol lloc del planeta amb números. Finalment, és útil distingir entre mapes físics, que mostren el relleu natural com muntanyes, rius i mars, i mapes polítics, que marquen fronteres, països i ciutats. Amb una mica de pràctica, combinar tots aquests elements et permet situar-te i moure't pel territori amb seguretat.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Mapa",
+        "aliases": [
+            "Lectura de mapes",
+            "Interpretar mapes",
+            "Orientació amb mapes",
+            "Cartografia bàsica"
+        ]
+    },
+    {
+        "titol": "Com funciona Internet",
+        "tema": "Internet",
+        "resum": "Internet és una xarxa mundial que connecta milers de milions d'ordinadors i dispositius entre ells, com mòbils, ordinadors portàtils i servidors. Quan envies un missatge, mires un vídeo o obres una pàgina web, la informació no viatja sencera d'un sol cop, sinó que es talla en trossets petits que s'anomenen paquets. Cada paquet viatja pel seu compte a través de molts cables, antenes i aparells anomenats encaminadors (routers), que fan de \"guàrdies de trànsit\" i decideixen el millor camí cap a la destinació. Perquè els paquets sàpiguen on han d'anar, cada dispositiu té una adreça pròpia, com una mena de número de telèfon, i tots segueixen unes regles comunes anomenades protocols (per exemple TCP/IP). Quan els paquets arriben al destí, es tornen a ajuntar en l'ordre correcte i tu veus la pàgina o el vídeo complet. Sovint la informació que demanes està guardada en servidors, que són ordinadors potents pensats per atendre moltes peticions alhora. Tot això passa en pocs segons, encara que les dades hagin recorregut mig món.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Internet",
+        "aliases": [
+            "internet",
+            "la xarxa",
+            "connexio a internet",
+            "xarxa d'ordinadors"
+        ]
+    },
+    {
+        "titol": "El WiFi: internet sense cables",
+        "tema": "El WiFi",
+        "resum": "El WiFi és una tecnologia que permet connectar dispositius com el mòbil, l'ordinador o la consola a internet sense necessitat de cables. Funciona gràcies a ones de ràdio, que són invisibles i viatgen per l'aire, igual que les que fan servir la ràdio o el mòbil. Al centre de tot hi ha un aparell anomenat router, que rep internet (normalment per un cable que arriba a casa) i el reparteix sense fils a tots els dispositius que tens a prop. Per connectar-t'hi sol caldre una contrasenya, perquè així només s'hi connecta qui tu vols i la xarxa queda protegida. El WiFi té un abast limitat: com més lluny estàs del router o com més parets hi ha pel mig, més feble es torna el senyal i més lenta va la connexió. Per això de vegades, en una habitació allunyada, el WiFi va malament tot i que a la resta de casa funcioni bé. És una eina molt pràctica que ha fet que ens puguem connectar des de gairebé qualsevol racó sense dependre dels cables.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Wi-Fi",
+        "aliases": [
+            "Wi-Fi",
+            "xarxa sense fils",
+            "wifi de casa",
+            "internet sense cables"
+        ]
+    },
+    {
+        "titol": "Què és una adreça IP",
+        "tema": "Adreça IP",
+        "resum": "Una adreça IP és un número que identifica cada dispositiu connectat a una xarxa, com un ordinador, un mòbil o una consola. Funciona una mica com l'adreça postal de casa teva: gràcies a ella, la informació que demanes (una pàgina web, un vídeo, un missatge) sap a quin aparell ha d'arribar. Les sigles IP volen dir \"Internet Protocol\", és a dir, el conjunt de regles que fan servir els dispositius per parlar entre ells per internet. Hi ha dos tipus principals d'adreces: les IPv4, que tenen la forma de quatre números separats per punts (per exemple 192.168.1.1), i les IPv6, més llargues i modernes, que es van crear perquè les IPv4 s'estaven esgotant amb tants aparells connectats al món. Normalment no l'has d'escriure tu mateix, perquè quan poses el nom d'una web hi ha un sistema (el DNS) que tradueix aquest nom a la seva adreça IP. A més, la teva IP pot canviar de tant en tant o ser diferent segons la xarxa des d'on et connectes, per exemple a casa o a l'institut.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Adre%C3%A7a_IP",
+        "aliases": [
+            "IP",
+            "adreça IP",
+            "Internet Protocol",
+            "número IP"
+        ]
+    },
+    {
+        "titol": "El web, els navegadors i les pàgines",
+        "tema": "El web",
+        "resum": "El World Wide Web (la \"web\") és el sistema que ens permet consultar pàgines i documents connectats entre si a través d'Internet, i el va inventar Tim Berners-Lee a finals dels anys vuitanta. Internet és la xarxa física de cables i servidors, mentre que la web és el conjunt de pàgines que hi viuen a sobre. Per veure aquestes pàgines fem servir un navegador, com Chrome, Firefox, Safari o Edge, que és el programa que demana la pàgina a un servidor i te la mostra a la pantalla. Les pàgines estan escrites en un llenguatge anomenat HTML, que indica què és un títol, un paràgraf, una imatge o un enllaç. Els enllaços són les paraules o imatges en què pots fer clic per saltar d'una pàgina a una altra, i són la idea clau que manté tota la web teixida. Quan el navegador i el servidor es comuniquen ho fan amb un protocol que es diu HTTP, i la versió segura, HTTPS, xifra la informació perquè ningú la pugui espiar pel camí. Per això és recomanable fixar-se que les adreces importants, com les de bancs o botigues, comencin per \"https\".",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/World_Wide_Web",
+        "aliases": [
+            "www",
+            "la web",
+            "pagines web",
+            "el navegador"
+        ]
+    },
+    {
+        "titol": "El núvol: els teus fitxers a internet",
+        "tema": "El núvol (cloud)",
+        "resum": "El núvol, o \"cloud\" en anglès, vol dir guardar fitxers i fer servir programes en ordinadors potents connectats a internet, anomenats servidors, en comptes de fer-ho només al disc del teu propi aparell. Aquests servidors són màquines reals que es troben en grans centres de dades repartits pel món, i hi accedeixes a través de la xarxa amb el mòbil, l'ordinador o la tauleta. Serveis com Google Drive, OneDrive o Dropbox et deixen pujar documents, vídeos i les teves fotos perquè quedin desats fora del telèfon i els puguis recuperar des de qualsevol lloc. Un dels grans avantatges és que pots accedir a les teves coses des de diferents dispositius i compartir-les fàcilment amb altres persones, i si perds o trenques el mòbil, els fitxers no es perden. Com a inconvenients, normalment necessites connexió a internet per fer-ho servir, i és important pensar en la privadesa, perquè confies les teves dades a una empresa. Molts serveis ofereixen un espai gratuït limitat i, si en vols més, cal pagar. Aplicacions que fas servir cada dia, com els correus electrònics, els jocs en línia o les plataformes de vídeo, també funcionen gràcies al núvol.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Computaci%C3%B3_en_n%C3%BAvol",
+        "aliases": [
+            "cloud",
+            "computació en núvol",
+            "el cloud",
+            "emmagatzematge al núvol"
+        ]
+    },
+    {
+        "titol": "CPU i GPU: els cervells de l'ordinador",
+        "tema": "CPU i GPU",
+        "resum": "La CPU (unitat central de processament) és el \"cervell\" principal de l'ordinador: s'encarrega de fer tota mena de càlculs i de coordinar la resta de components, però treballa amb pocs nuclis molt potents que fan les tasques gairebé una darrere l'altra. La GPU (unitat de processament gràfic) és una mena de cervell especialitzat que té centenars o milers de nuclis més senzills i pot fer moltíssimes operacions alhora. Per això la GPU és tan bona dibuixant els gràfics dels videojocs, on cal calcular el color de molts píxels al mateix temps. Resulta que aquesta manera de treballar en paral·lel també va molt bé per a la intel·ligència artificial, perquè entrenar una IA vol dir fer molts càlculs senzills repetits. Per això avui les GPU s'utilitzen molt per fer funcionar i entrenar models d'IA. En resum, la CPU és la més flexible i serveix per a gairebé tot, mentre que la GPU és l'especialista que brilla quan cal fer moltes coses a la vegada.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Unitat_de_processament_gr%C3%A0fic",
+        "aliases": [
+            "cpu i gpu",
+            "cpu vs gpu",
+            "el processador",
+            "la targeta gràfica"
+        ]
+    },
+    {
+        "titol": "RAM i emmagatzematge: la memòria de l'ordinador",
+        "tema": "RAM i emmagatzematge",
+        "resum": "La memòria RAM (de l'anglès Random Access Memory) és la memòria que l'ordinador fa servir mentre treballa: hi guarda de manera temporal els programes i les dades que té oberts en aquell moment perquè el processador hi pugui accedir molt de pressa. És molt ràpida, però volàtil, és a dir que quan apagues l'ordinador tot el que hi havia s'esborra. En canvi, l'emmagatzematge, com el disc dur tradicional (HDD) o els discos d'estat sòlid (SSD), guarda les dades de manera permanent, encara que apaguis l'aparell: és on viuen el sistema operatiu, els teus jocs, fotos i documents. Els SSD són força més ràpids que els discos durs mecànics, però en general l'emmagatzematge és més lent que la RAM i, a la vegada, sol oferir molta més capacitat. Una manera fàcil d'entendre-ho és imaginar la RAM com la teva taula d'estudi, on tens obert allò amb què treballes ara mateix, i l'emmagatzematge com l'armari o la prestatgeria on ho guardes tot quan acabes. Per això, tenir més RAM ajuda a fer anar diversos programes alhora sense que es ralenteixi, mentre que tenir més emmagatzematge et permet guardar més coses.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Mem%C3%B2ria_d%27acc%C3%A9s_aleatori",
+        "aliases": [
+            "RAM",
+            "memòria vs disc dur",
+            "SSD i disc dur",
+            "memòria de l'ordinador"
+        ]
+    },
+    {
+        "titol": "Bits, bytes i el sistema binari",
+        "tema": "Sistema binari",
+        "resum": "Els ordinadors no entenen lletres ni números com nosaltres: per dins només treballen amb dos valors, el 0 i l'1, que representen si passa corrent o no per un circuit. Cadascun d'aquests valors es diu bit, i és la unitat d'informació més petita que existeix. Quan ajuntem 8 bits formem un byte, que ja permet representar, per exemple, una lletra o un símbol. Com que els fitxers solen ser molt grans, fem servir múltiples més còmodes: un kilobyte (KB) són aproximadament mil bytes, un megabyte (MB) aproximadament un milió, un gigabyte (GB) aproximadament mil milions i un terabyte (TB) encara mil vegades més. Aquest sistema de comptar amb només dos símbols s'anomena sistema binari, i amb combinacions de zeros i uns es pot codificar text, imatges, música o vídeos. Així, qualsevol cosa que veus en una pantalla, per dins, no és res més que llargues sèries de 0 i 1.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Sistema_binari",
+        "aliases": [
+            "binari",
+            "bits i bytes",
+            "codi binari",
+            "zeros i uns"
+        ]
+    },
+    {
+        "titol": "Com funcionen les bateries",
+        "tema": "Bateries",
+        "resum": "Una bateria és un dispositiu que guarda energia en forma química i la transforma en energia elèctrica quan la necessitem. Per dins té dos pols, anomenats elèctrodes (un de positiu i un de negatiu), separats per una substància que deixa passar partícules carregades anomenada electròlit. Quan connectem la bateria a un aparell, dins seu es produeixen reaccions químiques que fan moure electrons d'un pol a l'altre, i aquest corrent d'electrons és el que dóna electricitat al mòbil o a la llanterna. Les bateries dels mòbils, portàtils i cotxes elèctrics solen ser de ió de liti, perquè guarden molta energia ocupant poc espai i pesant poc. Aquestes bateries són recarregables: quan les endollem, el corrent del carregador empeny les reaccions cap enrere i torna a deixar la bateria a punt, de manera que es poden descarregar i carregar moltes vegades. Amb el temps, però, els materials de dins es van desgastant i la bateria perd capacitat, així que cada cop dura menys abans de tornar-la a carregar.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bateria_el%C3%A8ctrica",
+        "aliases": [
+            "Piles",
+            "Bateria elèctrica",
+            "Bateries de liti",
+            "Acumuladors"
+        ]
+    },
+    {
+        "titol": "El Bluetooth: connectar sense cables",
+        "tema": "Bluetooth",
+        "resum": "El Bluetooth és una tecnologia que permet connectar dispositius entre si sense cap cable, a curta distància, fent servir ones de ràdio. Gràcies a ell pots enllaçar el mòbil amb uns auriculars sense fils, amb un altaveu o amb un comandament per jugar, i enviar-hi so o dades per l'aire. Normalment funciona bé a una distància d'uns quants metres, així que està pensat per a coses que tens a prop, no per connectar-te a llocs llunyans com fa el wifi amb internet. Per fer-ho servir cal \"aparellar\" o emparellar els aparells la primera vegada, és a dir, dir-los que es reconeguin i confiïn l'un en l'altre. Una de les seves grans virtuts és que gasta molt poca energia, sobretot les versions modernes, cosa molt útil per a aparells petits com rellotges intel·ligents o auriculars amb bateria. El nom i el símbol vénen d'un antic rei escandinau, i la tecnologia la coordina una organització internacional formada per moltes empreses. Avui en dia el trobem en milions d'aparells de tot el món.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bluetooth",
+        "aliases": [
+            "BT",
+            "connexió sense fils",
+            "auriculars sense fils",
+            "emparellament"
+        ]
+    },
+    {
+        "titol": "El GPS: saber on ets gràcies als satèl·lits",
+        "tema": "El GPS",
+        "resum": "El GPS (de l'anglès Global Positioning System, sistema de posicionament global) és una tecnologia que permet saber en quin punt exacte de la Terra et trobes. Funciona gràcies a una xarxa de satèl·lits que donen voltes al voltant del planeta i envien senyals de ràdio cap a la superfície. El teu mòbil o el navegador del cotxe rep aquests senyals i calcula la distància fins a diversos satèl·lits alhora; combinant aquestes distàncies pot determinar la teva posició, una idea que es coneix com a trilateració. Perquè el càlcul surti bé, els satèl·lits porten rellotges molt precisos i el receptor necessita captar el senyal de com a mínim quatre satèl·lits. El GPS original el va crear l'exèrcit dels Estats Units i avui s'utilitza cada dia per a coses tan diferents com els mapes del telèfon, la navegació guiada o seguir rutes quan fas esport. Actualment existeixen altres sistemes semblants, com l'europeu Galileo, el rus GLONASS o el xinès BeiDou, i molts aparells els fan servir tots junts per ser encara més exactes.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Sistema_de_posicionament_global",
+        "aliases": [
+            "GPS",
+            "Sistema de posicionament global",
+            "navegador per satèl·lit",
+            "geolocalització"
+        ]
+    },
+    {
+        "titol": "Els codis QR: punts que guarden informació",
+        "tema": "Codis QR",
+        "resum": "Un codi QR és aquell quadrat ple de punts negres i blancs que segur que has vist en menús de restaurants, cartells o etiquetes de productes. La sigla QR ve de l'anglès \"Quick Response\", que vol dir \"resposta ràpida\", perquè es pot llegir molt de pressa. A dins guarda informació, com ara un enllaç a una pàgina web, un text, dades de contacte o una xarxa de wifi. Per llegir-lo només cal apuntar-hi amb la càmera del mòbil, i el telèfon t'obre automàticament allò que el codi conté. Es va inventar al Japó als anys noranta per a la indústria de l'automòbil, per controlar peces de manera ràpida, i amb el temps s'ha estès a tot arreu. A diferència dels codis de barres clàssics, que només es llegeixen en una direcció, el codi QR guarda dades en dues direccions (amunt-avall i esquerra-dreta), i per això pot contenir molta més informació. Com que és tan fàcil obrir-los, també convé anar amb compte i no escanejar codis sospitosos, perquè et podrien portar a una pàgina enganyosa.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Codi_QR",
+        "aliases": [
+            "Codi QR",
+            "QR code",
+            "Codi de resposta ràpida",
+            "Codis quadrats de la càmera"
+        ]
+    },
+    {
+        "titol": "Pantalles i píxels: com es formen les imatges",
+        "tema": "Pantalles i píxels",
+        "resum": "Quan mires el mòbil, la tele o l'ordinador, sembla que veus fotos i vídeos sencers, però en realitat la imatge està feta de milers o milions de puntets diminuts de color anomenats píxels. Cada píxel pot canviar de color combinant tres colors bàsics de llum (vermell, verd i blau), i tots junts formen el que veus. La resolució és el nombre de píxels que té la pantalla: com més píxels, més detall i més nítida es veu la imatge; per això una pantalla 4K, que en té molts més, es veu més fina que una de HD. Si t'acostes molt a una pantalla pots arribar a distingir els píxels per separat, com si fossin rajoletes de colors. També hi ha diferents tipus de pantalla, com les LCD i les OLED, que aconsegueixen la llum i els colors de maneres diferents: per exemple, a les OLED cada píxel fa la seva pròpia llum i pot apagar-se del tot per mostrar negres més intensos. Saber tot això ajuda a entendre per què algunes pantalles es veuen millor que altres i per què la mida i la distància també compten.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/P%C3%ADxel",
+        "aliases": [
+            "píxels",
+            "resolució de pantalla",
+            "HD i 4K",
+            "tipus de pantalla"
+        ]
+    },
+    {
+        "titol": "Virus informàtics i malware: com et protegeixes",
+        "tema": "Virus i malware",
+        "resum": "El malware (de l'anglès \"malicious software\", programari maliciós) és qualsevol programa creat per fer mal als teus dispositius o per robar-te informació sense que ho sàpigues. Dins d'aquest grup hi ha els virus, que s'amaguen dins d'altres fitxers o programes i es copien per estendre's; els cucs, que es propaguen sols per la xarxa; els troians, que semblen una cosa inofensiva però amaguen una trampa; el ransomware, que bloqueja els teus fitxers i demana diners per desbloquejar-los, i el programari espia, que recull dades teves. La via d'entrada més habitual és Internet, sobretot el correu electrònic amb adjunts o enllaços enganyosos, però també descàrregues poc fiables, memòries USB infectades i pàgines web fraudulentes. Per defensar-te pots fer servir un antivirus i mantenir-lo actualitzat, ja que detecta i elimina molts d'aquests programes. A més, és important mantenir el sistema operatiu i les aplicacions al dia, no obrir adjunts ni clicar enllaços d'origen desconegut, descarregar només de llocs oficials i fer còpies de seguretat per si de cas. Amb una mica de prudència i sentit comú redueixes moltíssim el risc d'acabar infectat.",
+        "font": "Viquipèdia (Programari maliciós)",
+        "url": "https://ca.wikipedia.org/wiki/Programari_maliciós",
+        "aliases": [
+            "malware",
+            "programari maliciós",
+            "virus informàtics",
+            "programes dolents"
+        ]
+    },
+    {
+        "titol": "Contrasenyes segures i ciberseguretat",
+        "tema": "Ciberseguretat",
+        "resum": "La ciberseguretat és el conjunt de mesures que serveixen per protegir els nostres aparells, comptes i dades personals de la gent que vol robar-los o fer-ne un mal ús. Una de les coses més importants és fer servir contrasenyes llargues i difícils d'endevinar, i no repetir la mateixa contrasenya en pàgines diferents: així, si en descobreixen una, la resta de comptes segueixen protegits. Una bona idea és activar la verificació en dos passos, que demana una segona comprovació (per exemple, un codi que arriba al mòbil) a més de la contrasenya, de manera que algú que sàpiga la teva clau encara no pugui entrar. També convé desconfiar dels enllaços i missatges sospitosos, perquè molts atacs es fan amb correus o webs falsos que imiten els reals per enganyar-te i robar-te dades; això s'anomena phishing. En general, pensa bé quina informació personal comparteixes a internet i amb qui, perquè un cop publicada és molt difícil de retirar. Mantenir els programes i el mòbil actualitzats també ajuda a tapar forats de seguretat. Amb uns quants hàbits senzills pots reduir molt el risc de tenir problemes.",
+        "font": "Wikipedia",
+        "url": "https://ca.wikipedia.org/wiki/Seguretat_inform%C3%A0tica",
+        "aliases": [
+            "seguretat informàtica",
+            "contrasenyes segures",
+            "protegir-se a internet",
+            "phishing"
+        ]
+    },
+    {
+        "titol": "El programari lliure i de codi obert",
+        "tema": "Programari lliure",
+        "resum": "El programari lliure i de codi obert és aquell el codi del qual (les instruccions amb què està fet el programa) és públic, de manera que qualsevol persona el pot mirar, copiar, modificar i compartir. Això és molt diferent del programari privatiu, com Windows o molts videojocs, on el codi està tancat i només l'empresa propietària el pot canviar. Gràcies a aquesta obertura, milers de programadors de tot el món col·laboren de manera voluntària per millorar els programes i corregir-ne els errors. Un exemple molt conegut és el sistema operatiu Linux, que funciona en servidors, mòbils Android i molts ordinadors. També són lliures o de codi obert programes que potser fas servir, com el navegador Firefox, el paquet ofimàtic LibreOffice o el reproductor VLC. La idea de fons és que compartir el coneixement fa que la tecnologia avanci més de pressa i sigui accessible per a tothom, sovint de manera gratuïta.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Programari_lliure",
+        "aliases": [
+            "codi obert",
+            "open source",
+            "software lliure",
+            "free software"
+        ]
+    },
+    {
+        "titol": "La Segona Guerra Mundial",
+        "tema": "Segona Guerra Mundial",
+        "resum": "La Segona Guerra Mundial va ser un conflicte armat que va durar del 1939 al 1945 i va ser la guerra més gran i mortal de la història, amb desenes de milions de morts, la majoria d'ells civils. Va enfrontar dos grans bàndols: els Aliats (entre els quals hi havia el Regne Unit, la Unió Soviètica, els Estats Units i França) contra les potències de l'Eix (principalment l'Alemanya nazi, Itàlia i el Japó). La guerra va començar a Europa quan l'Alemanya de Hitler va envair Polònia, però aviat es va estendre per molts continents, amb combats a Europa, el nord d'Àfrica, Àsia i l'oceà Pacífic. Durant el conflicte, el règim nazi va dur a terme l'Holocaust, l'assassinat sistemàtic de milions de persones, sobretot jueves, un dels episodis més terribles de la història. La guerra va acabar el 1945 amb la derrota de l'Eix, primer a Europa i després al Japó, després que els Estats Units llancessin dues bombes atòmiques sobre les ciutats japoneses d'Hiroshima i Nagasaki. Les conseqüències van ser enormes: van canviar les fronteres del món, van néixer les Nacions Unides per evitar nous conflictes i va començar una llarga rivalitat entre els Estats Units i la Unió Soviètica coneguda com la Guerra Freda.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Segona_Guerra_Mundial",
+        "aliases": [
+            "segona guerra mundial",
+            "la segona guerra mundial",
+            "ii guerra mundial",
+            "sgm",
+            "wwii"
+        ]
+    },
+    {
+        "titol": "Per què va esclatar la Segona Guerra Mundial",
+        "tema": "Causes de la Segona Guerra Mundial",
+        "resum": "La Segona Guerra Mundial (1939-1945) no va començar de cop, sinó que va ser el resultat de diversos problemes que s'havien anat acumulant durant anys. Després de la Primera Guerra Mundial, el Tractat de Versalles va imposar a Alemanya unes condicions molt dures, com pagar grans indemnitzacions i perdre territoris, cosa que va deixar molta gent alemanya humiliada i ressentida. A finals dels anys vint i durant els trenta, una greu crisi econòmica mundial va provocar atur i pobresa, i això va fer que molta gent perdés la confiança en els governs democràtics. En aquest ambient van guanyar força règims feixistes i autoritaris, com el nazisme d'Adolf Hitler a Alemanya o el feixisme de Mussolini a Itàlia, que prometien ordre i grandesa nacional però es basaven en la dictadura, el militarisme i l'odi cap a altres pobles. Aquests règims volien expandir-se i ocupar nous territoris, i Alemanya va anar annexionant i envaint zones veïnes sense que les altres potències ho aturessin a temps. Finalment, la invasió alemanya de Polònia el setembre de 1939 va fer que el Regne Unit i França declaressin la guerra, donant inici al conflicte. Així, la combinació de rancúnia històrica, problemes econòmics, ideologies totalitàries i ambició territorial va portar al pitjor conflicte de la història.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Causes_de_la_Segona_Guerra_Mundial",
+        "aliases": [
+            "causes de la segona guerra mundial",
+            "per què va començar la segona guerra mundial",
+            "origen de la segona guerra mundial",
+            "per què va esclatar la guerra"
+        ]
+    },
+    {
+        "titol": "Adolf Hitler i el nazisme",
+        "tema": "Hitler i el nazisme",
+        "resum": "Adolf Hitler va ser el dictador d'Alemanya entre el 1933 i el 1945, com a líder del partit nazi (Partit Nacionalsocialista). El nazisme era una ideologia totalitària i profundament racista: defensava que existia una raça superior i negava els drets i la dignitat de moltes persones, especialment del poble jueu, però també d'altres minories i de qualsevol que s'oposés al règim. Hitler va eliminar la democràcia, va prohibir els altres partits i va controlar la premsa, la policia i l'educació per imposar les seves idees i perseguir els qui pensaven diferent. La seva política agressiva va portar a la Segona Guerra Mundial (1939-1945), el conflicte més mortífer de la història. Durant aquests anys, el règim nazi va dur a terme l'Holocaust, l'assassinat sistemàtic de milions de persones, sobretot jueus, en un dels crims més greus que mai s'han comès. Alemanya va perdre la guerra el 1945 i Hitler es va suïcidar abans de la derrota final. Avui estudiem aquesta història amb rigor i respecte per recordar les víctimes i per entendre per què cal defensar sempre la democràcia, els drets humans i la igualtat de totes les persones.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Adolf_Hitler",
+        "aliases": [
+            "Hitler",
+            "nazisme",
+            "partit nazi",
+            "Tercer Reich"
+        ]
+    },
+    {
+        "titol": "Els Aliats i l'Eix a la Segona Guerra Mundial",
+        "tema": "Aliats i Eix",
+        "resum": "Durant la Segona Guerra Mundial (1939-1945), el món es va dividir en dos grans bàndols enfrontats. D'una banda hi havia les potències de l'Eix, formades principalment per l'Alemanya nazi de Hitler, la Itàlia feixista de Mussolini i el Japó, països governats per règims autoritaris que volien expandir el seu territori i la seva influència. De l'altra banda hi havia els Aliats, entre els quals destacaven el Regne Unit, França, la Unió Soviètica (URSS) i els Estats Units, juntament amb molts altres països de tot el món. Al principi semblava que l'Eix guanyava terreny ràpidament, però l'entrada de la URSS i dels EUA al conflicte el 1941 va anar canviant l'equilibri de forces. Finalment, l'any 1945, els Aliats van derrotar les potències de l'Eix i la guerra va acabar. Va ser el conflicte més mortífer de la història, amb desenes de milions de víctimes i episodis molt greus com l'Holocaust, en què el règim nazi va perseguir i assassinar milions de persones, sobretot jueves.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Segona_Guerra_Mundial",
+        "aliases": [
+            "Eix i Aliats",
+            "bàndols de la Segona Guerra Mundial",
+            "potències de l'Eix",
+            "països aliats"
+        ]
+    },
+    {
+        "titol": "L'inici de la Segona Guerra Mundial: la invasió de Polònia",
+        "tema": "Invasió de Polònia",
+        "resum": "L'1 de setembre de 1939, l'Alemanya nazi de Hitler va envair Polònia sense declarar la guerra abans, fent servir una estratègia ràpida d'atacs combinats amb tancs i aviació coneguda com a Blitzkrieg, és a dir, \"guerra llampec\". Pocs dies abans, Alemanya havia firmat un pacte de no-agressió amb la Unió Soviètica que incloïa repartir-se Polònia en secret, i el 17 de setembre la Unió Soviètica també va entrar al país per l'est. Davant de la invasió, el Regne Unit i França, que havien promès defensar Polònia, van declarar la guerra a Alemanya el 3 de setembre de 1939. Aquest moment es considera l'inici de la Segona Guerra Mundial a Europa, un conflicte que duraria fins al 1945 i que va causar molt patiment i milions de morts. Tot i les declaracions de guerra, els aliats gairebé no van poder ajudar Polònia, que va ser ocupada en poques setmanes. Aquells fets van marcar el començament d'una de les etapes més dures de la història del segle XX.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Invasió_de_Polònia",
+        "aliases": [
+            "Invasió de Polònia 1939",
+            "Inici de la Segona Guerra Mundial",
+            "1 de setembre de 1939",
+            "Blitzkrieg a Polònia"
+        ]
+    },
+    {
+        "titol": "La batalla d'Anglaterra",
+        "tema": "Batalla d'Anglaterra",
+        "resum": "La batalla d'Anglaterra va ser un gran enfrontament aeri que va passar l'any 1940, durant la Segona Guerra Mundial. Després de conquerir bona part d'Europa, l'Alemanya nazi volia obligar el Regne Unit a rendir-se i, per fer-ho, necessitava primer dominar el cel britànic. L'aviació alemanya, la Luftwaffe, va enviar centenars d'avions a bombardejar aeroports, fàbriques i, més endavant, ciutats com Londres. Davant seu hi havia la RAF, l'aviació britànica, que tot i tenir menys avions va resistir gràcies a pilots molt valents, a l'ús del radar per detectar els atacs i a caces com els Spitfire i els Hurricane. Després de mesos de combats molt durs, Alemanya no va aconseguir el seu objectiu i va abandonar el pla d'envair l'illa. Va ser una de les primeres grans derrotes alemanyes de la guerra i va donar esperança als països que s'hi oposaven. El primer ministre britànic, Winston Churchill, va resumir l'agraïment del país als seus pilots amb una frase que es va fer famosa: mai tanta gent havia degut tant a tan pocs.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Batalla_d%27Anglaterra",
+        "aliases": [
+            "Battle of Britain",
+            "La batalla aèria del 1940",
+            "RAF contra la Luftwaffe",
+            "Defensa del Regne Unit"
+        ]
+    },
+    {
+        "titol": "L'Holocaust",
+        "tema": "L'Holocaust",
+        "resum": "L'Holocaust va ser la persecució i l'assassinat sistemàtic d'uns sis milions de jueus a Europa, dut a terme pel règim nazi d'Adolf Hitler i els seus col·laboradors abans i durant la Segona Guerra Mundial. Els nazis defensaven idees racistes i antisemites, és a dir, odiaven els jueus, i van anar treient-los drets fins a empresonar-los i deportar-los. Moltes persones van ser tancades en camps de concentració i d'extermini, on van morir per assassinat, fam, malalties i treballs forçats. A més dels jueus, els nazis també van perseguir i matar altres grups, com els gitanos, les persones amb discapacitat, opositors polítics i altres minories. Aquests fets es coneixen avui com un genocidi, perquè es volia eliminar tot un poble pel simple fet d'existir. Quan la guerra va acabar el 1945, el món va descobrir l'abast d'aquesta tragèdia. Recordar l'Holocaust amb respecte ens ajuda a entendre on poden portar l'odi i el racisme, i a treballar perquè no torni a passar.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Holocaust",
+        "aliases": [
+            "Shoah",
+            "Genocidi nazi",
+            "Exterminació dels jueus",
+            "Holocaust nazi"
+        ]
+    },
+    {
+        "titol": "Anna Frank i el seu diari",
+        "tema": "Anna Frank",
+        "resum": "Anna Frank va ser una nena jueva nascuda a Alemanya l'any 1929, la família de la qual va fugir als Països Baixos per escapar de la persecució dels nazis. Durant la Segona Guerra Mundial, quan Alemanya ocupava els Països Baixos, els jueus eren perseguits, així que la família es va amagar en unes habitacions secretes darrere de l'oficina del pare, a Amsterdam, on van viure ocults uns dos anys. En aquell amagatall, Anna va escriure un diari en què explicava la seva vida, les seves pors i els seus somnis amb molta sensibilitat. El 1944 van ser descoberts i deportats a camps de concentració, on Anna va morir el 1945, encara molt jove. El seu pare, l'únic supervivent de la família, va publicar el diari després de la guerra. Avui aquest llibre s'ha traduït a moltes llengües i ha esdevingut un símbol de les víctimes de l'Holocaust i un record per no oblidar mai aquells fets.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Anna_Frank",
+        "aliases": [
+            "Ana Frank",
+            "El diari d'Anna Frank",
+            "Annelies Marie Frank",
+            "Diari d'Anne Frank"
+        ]
+    },
+    {
+        "titol": "El front oriental i Stalingrad",
+        "tema": "Stalingrad",
+        "resum": "Durant la Segona Guerra Mundial, l'Alemanya nazi va envair la Unió Soviètica el juny de 1941 en una gran ofensiva coneguda com a Operació Barbarroja, obrint així el que es va anomenar el front oriental. Aquest front va ser un dels escenaris més grans i durs de tota la guerra, amb un nombre enorme de soldats i de víctimes per les dues bandes. Un dels moments clau va ser la batalla de Stalingrad, una ciutat soviètica, que es va combatre entre l'estiu del 1942 i el febrer del 1943. La lluita va ser extremadament dura, amb combats carrer per carrer i un fred hivernal molt intens que va afectar especialment l'exèrcit alemany. Finalment, les tropes soviètiques van envoltar i derrotar les forces alemanyes, que es van haver de rendir. Stalingrad es considera un punt d'inflexió de la guerra, perquè a partir d'aquí l'avenç alemany es va aturar i l'Exèrcit Roig va començar a recuperar terreny cap a l'oest. La batalla va causar centenars de milers de morts, i per això és recordada com un dels episodis més tràgics del conflicte.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Batalla_de_Stalingrad",
+        "aliases": [
+            "Batalla de Stalingrad",
+            "Front de l'Est",
+            "Operació Barbarroja",
+            "Guerra a l'URSS"
+        ]
+    },
+    {
+        "titol": "Pearl Harbor i la guerra al Pacífic",
+        "tema": "Pearl Harbor",
+        "resum": "El 7 de desembre de 1941, el Japó va atacar per sorpresa la base naval nord-americana de Pearl Harbor, a les illes Hawaii. L'atac, fet amb avions llançats des de portaavions, va causar molts morts i va destruir o danyar nombrosos vaixells i avions dels Estats Units. L'endemà, els Estats Units van declarar la guerra al Japó i així van entrar de ple a la Segona Guerra Mundial, primer al Pacífic i després també contra Alemanya i els seus aliats. Durant els anys següents, els Estats Units i el Japó es van enfrontar en una guerra molt dura pel control de l'oceà Pacífic, amb batalles navals i combats a moltes illes. A poc a poc els Estats Units van anar guanyant terreny fins que la guerra va acabar el 1945. Aquest conflicte va provocar un enorme patiment per a milions de persones i va canviar la història del segle XX.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Atac_a_Pearl_Harbor",
+        "aliases": [
+            "Atac a Pearl Harbor",
+            "Guerra del Pacífic",
+            "Pearl Harbor 1941",
+            "EUA a la Segona Guerra Mundial"
+        ]
+    },
+    {
+        "titol": "El Dia D: el desembarcament de Normandia",
+        "tema": "Dia D",
+        "resum": "El Dia D va ser el 6 de juny de 1944, durant la Segona Guerra Mundial, quan els exèrcits aliats van desembarcar a les platges de Normandia, al nord de França, que llavors estava ocupada per l'Alemanya nazi. L'operació, coneguda amb el nom en clau d'Operació Overlord, va ser un dels desembarcaments militars més grans de la història, amb la participació sobretot de tropes dels Estats Units, el Regne Unit i el Canadà, a més d'altres països aliats. Les platges van rebre noms en clau com Utah, Omaha, Gold, Juno i Sword, i en algunes els soldats van trobar una resistència molt dura. Va ser una jornada amb moltíssimes víctimes a banda i banda, però aconseguir aquest punt de partida va permetre als Aliats avançar per Europa. A partir d'aquí van anar alliberant França i altres territoris ocupats, fet que va contribuir de manera decisiva a la derrota de l'Alemanya nazi l'any 1945. Per això el Dia D es recorda com un moment clau que va canviar el rumb de la guerra a Europa.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Desembarcament_de_Normandia",
+        "aliases": [
+            "el dia d",
+            "dia d",
+            "desembarcament de normandia",
+            "normandia"
+        ]
+    },
+    {
+        "titol": "Les bombes atòmiques d'Hiroshima i Nagasaki",
+        "tema": "Hiroshima i Nagasaki",
+        "resum": "A l'agost de 1945, durant els últims mesos de la Segona Guerra Mundial, els Estats Units van llançar dues bombes atòmiques sobre el Japó. La primera va caure sobre la ciutat d'Hiroshima el 6 d'agost, i la segona sobre Nagasaki el 9 d'agost. Eren un tipus d'arma completament nou, molt més destructiu que res vist fins aleshores, i van causar la mort de moltes desenes de milers de persones, la majoria civils, tant per l'explosió com per les ferides i la radiació posteriors. Pocs dies després, el 15 d'agost, el Japó va anunciar la seva rendició, fet que va posar fi a la guerra al Pacífic i, amb ella, a la Segona Guerra Mundial. Encara avui els historiadors debaten si l'ús d'aquestes bombes era necessari per acabar la guerra. El que sí que és clar és que van mostrar al món el poder terrible de les armes nuclears, un perill que continua sent un tema molt seriós en l'actualitat.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bombardejos_at%C3%B2mics_d%27Hiroshima_i_Nagasaki",
+        "aliases": [
+            "Hiroshima i Nagasaki",
+            "bombes atòmiques al Japó",
+            "bomba nuclear de 1945",
+            "final de la guerra al Pacífic"
+        ]
+    },
+    {
+        "titol": "El final de la Segona Guerra Mundial",
+        "tema": "Final de la guerra",
+        "resum": "La Segona Guerra Mundial va acabar l'any 1945 amb la victòria dels aliats. A Europa, l'Alemanya nazi es va rendir el maig de 1945, i la guerra al Pacífic va acabar a l'agost, després que els Estats Units llancessin bombes atòmiques sobre les ciutats japoneses de Hiroshima i Nagasaki. Va ser el conflicte més mortífer de la història: es calcula que hi van morir desenes de milions de persones, entre soldats i civils, i durant la guerra es va cometre l'Holocaust, l'extermini de milions de jueus i altres col·lectius per part del règim nazi. Per intentar evitar una altra guerra mundial, el 1945 es va crear l'Organització de les Nacions Unides (ONU), pensada per afavorir el diàleg i la pau entre els països. Tot i la victòria compartida, els antics aliats aviat es van dividir en dos blocs: el bloc occidental, liderat pels Estats Units, i el bloc comunista, liderat per la Unió Soviètica. Aquesta tensió, sense un enfrontament militar directe entre les dues grans potències, va donar pas a un llarg període conegut com la Guerra Freda.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Segona_Guerra_Mundial",
+        "aliases": [
+            "Fi de la Segona Guerra Mundial",
+            "1945 i la postguerra",
+            "Victòria aliada",
+            "Inici de la Guerra Freda"
+        ]
+    },
+    {
+        "titol": "Winston Churchill",
+        "tema": "Winston Churchill",
+        "resum": "Winston Churchill (1874-1965) va ser un polític britànic que es va fer famós sobretot per liderar el Regne Unit durant la major part de la Segona Guerra Mundial, com a primer ministre des del 1940. Va arribar al càrrec just quan l'Alemanya nazi d'Adolf Hitler dominava bona part d'Europa, i va animar la gent del seu país a no rendir-se en un moment molt difícil. És recordat pels seus discursos potents, que ajudaven a mantenir l'ànim de la població i de l'exèrcit. Sota el seu lideratge, el Regne Unit va formar part dels Aliats, juntament amb països com els Estats Units i la Unió Soviètica, que finalment van derrotar l'Alemanya nazi el 1945. Després de la guerra va deixar i va tornar a ocupar el càrrec de primer ministre durant uns anys a la dècada de 1950. A més de polític, va ser escriptor i fins i tot va rebre el Premi Nobel de Literatura, tot i que, com molts personatges històrics, també ha estat criticat per algunes de les seves idees i decisions.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Winston_Churchill",
+        "aliases": [
+            "Churchill",
+            "Sir Winston Churchill",
+            "Winston Leonard Spencer Churchill"
+        ]
+    },
+    {
+        "titol": "Les bicicletes de muntanya (BTT)",
+        "tema": "Bicicletes de muntanya",
+        "resum": "Les bicicletes de muntanya, conegudes com a BTT (bicicleta tot terreny) o MTB en anglès, són bicicletes pensades per circular fora de l'asfalt, per camins, boscos i terrenys irregulars. Per aguantar els cops i les pedres, tenen un quadre robust i rodes amples amb pneumàtics de tacs que agafen bé a la terra, el fang o la grava. La majoria porten suspensió, que són uns amortidors que absorbeixen les sotragades: si només en duen al davant es diuen rígides darrere, i si en porten davant i darrere es diuen de doble suspensió. També solen tenir molts canvis de marxa per pujar costes empinades i frens potents, sovint de disc, per frenar amb seguretat als baixos. Aquest esport va néixer als Estats Units cap als anys setanta, quan uns aficionats van començar a baixar muntanyes amb bicicletes modificades. Avui hi ha diverses modalitats, com el camp a través (cross-country), el descens (downhill) o l'enduro, i el ciclisme de muntanya és fins i tot esport olímpic. Per practicar-lo és molt recomanable dur casc i conèixer bé el recorregut.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bicicleta_de_muntanya",
+        "aliases": [
+            "BTT",
+            "MTB",
+            "bici de muntanya",
+            "mountain bike"
+        ]
+    },
+    {
+        "titol": "Les parts d'una bici de muntanya",
+        "tema": "Parts de la bici",
+        "resum": "Una bicicleta de muntanya (BTT) està pensada per circular per camins i terrenys irregulars, i totes les seves parts treballen juntes perquè sigui resistent i còmoda. El cor de la bici és el quadre, l'estructura central a la qual s'enganxen tots els altres components; sol ser d'alumini, d'acer o de fibra de carboni. Les rodes porten pneumàtics amples i amb dibuix marcat (els tacs) per agafar-se bé al terra, i tot el conjunt es controla amb el manillar, que serveix per dirigir, i amb el selló o seient, on t'asseus. La transmissió és el que mou la bici quan pedales: inclou els pedals, els plats, la cadena, els pinyons i els canvis o desviadors, que et deixen triar marxes per pujar o baixar amb menys esforç. Els frens, sovint de disc en aquest tipus de bici, et permeten reduir la velocitat i aturar-te amb seguretat. Finalment, la suspensió (com la forquilla davantera amb molla) absorbeix els cops i els sots del terreny perquè el viatge sigui més suau i tinguis més control.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bicicleta_de_muntanya",
+        "aliases": [
+            "BTT",
+            "mountain bike",
+            "bici de muntanya",
+            "parts de la bicicleta"
+        ]
+    },
+    {
+        "titol": "La suspensió de la bici: hardtail i doble",
+        "tema": "Suspensió de bici",
+        "resum": "La suspensió d'una bicicleta serveix per absorbir els cops i les vibracions quan passes per terrenys irregulars, com pedres, arrels o sots. La peça més habitual és la forquilla davantera, que porta uns elements (sovint amb molles i oli o aire) que es comprimeixen quan la roda del davant topa amb un obstacle. Segons quanta suspensió porten, les bicicletes es classifiquen en dos tipus principals: les hardtail, que només tenen suspensió a la roda del davant i tenen el darrere rígid, i les de doble suspensió, que n'incorporen tant al davant com al darrere. Les hardtail solen ser més lleugeres, més senzilles i sovint més barates, i van molt bé per a camins no gaire bruscos. Les de doble suspensió ofereixen més comoditat i control en baixades i terrenys molt accidentats, però acostumen a ser més pesades i cares. Triar-ne una o altra depèn sobretot del tipus de terreny per on penses anar i de com vols pedalar.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bicicleta_de_muntanya",
+        "aliases": [
+            "suspensió de la bici",
+            "hardtail vs doble suspensió",
+            "forquilla davantera",
+            "amortiguació de la bicicleta"
+        ]
+    },
+    {
+        "titol": "Els canvis i les marxes de la bici",
+        "tema": "Marxes de la bici",
+        "resum": "Les marxes de la bicicleta serveixen per adaptar l'esforç que fas amb les cames al terreny i a la velocitat que vols anar. El sistema es basa en uns plats, que són les rodes dentades de davant unides als pedals, i uns pinyons, que són les rodes dentades de darrere, al costat de la roda. Uns mecanismes anomenats desviadors mouen la cadena d'un plat o d'un pinyó a un altre quan acciones els comandaments del manillar, i així canvies de marxa. Les marxes curtes (un plat petit amb un pinyó gran) fan que pedalar sigui més fàcil, però avances poc a cada pedalada: són ideals per pujar costes. Les marxes llargues (un plat gran amb un pinyó petit) costen més de moure, però et fan avançar molt a cada pedalada, així que van bé per anar ràpid en pla o en baixada. La idea és buscar sempre una marxa on puguis pedalar a un ritme còmode, ni massa dur ni massa fluix, sense forçar els genolls.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Canvi_de_marxes",
+        "aliases": [
+            "canvi de marxes",
+            "plats i pinyons",
+            "desviadors de la bici",
+            "marxes de la bicicleta"
+        ]
+    },
+    {
+        "titol": "Els frens de disc",
+        "tema": "Frens de disc",
+        "resum": "Els frens de disc són un sistema per aturar les rodes que té un disc metàl·lic enganxat al centre de la roda, és a dir, al boixa, que gira amb ella. Quan acciones la maneta o el pedal, unes peces anomenades pastilles pressionen aquest disc des dels dos costats i el fregament fa que la roda vagi més a poc a poc o s'aturi. Aquest sistema pot ser mecànic, quan la força es transmet amb un cable, o hidràulic, quan es transmet amb un líquid dins d'uns tubs, que sol oferir més suavitat i potència. Comparats amb els frens de patí, que premen directament la llanta, els de disc acostumen a donar més força de frenada i un control més precís. A més, funcionen millor quan tot està mullat o brut, perquè el disc està al centre i la pluja i el fang l'afecten menys que no pas la llanta. Per això són molt habituals en cotxes, motos i, cada cop més, en bicicletes de muntanya i de carretera.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Fre_de_disc",
+        "aliases": [
+            "frens de disc",
+            "disc brakes",
+            "frenada de disc",
+            "frens hidràulics"
+        ]
+    },
+    {
+        "titol": "Les disciplines del BTT",
+        "tema": "Disciplines BTT",
+        "resum": "El BTT (bicicleta tot terreny, en anglès mountain bike) és el ciclisme que es practica fora de l'asfalt, per camins, boscos i muntanya, i té diverses disciplines amb estils i bicicletes molt diferents. El camp a través, conegut com a XC (de cross-country), són curses llargues per pujades i baixades on importa molt el fons físic; la bici és lleugera i ràpida, amb poca suspensió. El trail és la modalitat més polivalent i pensada per gaudir de rutes variades, ni tan exigent en la pujada com el XC ni tan extrema en la baixada. L'enduro combina trams cronometrats sobretot de baixada amb pujades que normalment no compten per a la classificació, i fa servir bicicletes resistents amb força suspensió. El descens o downhill (DH) consisteix a baixar el més de pressa possible per terrenys molt abruptes, amb salts i pedres; s'hi puja amb remuntadors i la bici té molta suspensió, frens potents i és la més robusta de totes. En general, com més extrema és la baixada, més suspensió i resistència necessita la bicicleta, i sovint també més proteccions porta el ciclista.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bicicleta_de_muntanya",
+        "aliases": [
+            "mountain bike",
+            "bici de muntanya",
+            "MTB",
+            "ciclisme de muntanya"
+        ]
+    },
+    {
+        "titol": "Manteniment bàsic de la bici",
+        "tema": "Manteniment bici",
+        "resum": "Mantenir la bici en bon estat la fa més segura i fa que duri molts més anys. Primer de tot, convé netejar-la de tant en tant amb aigua, sabó suau i un drap per treure el fang i la pols, sobretot de la cadena i els plats. Després s'ha de greixar la cadena amb un oli especial per a bicis (no en posis massa) perquè rodi suau i no es rovelli; si la cadena grinyola, normalment és que li falta lubricant. També és important comprovar que les rodes tinguin la pressió d'aire correcta, que sol venir indicada al lateral del pneumàtic, perquè una roda massa desinflada frena més i es punxa amb facilitat. Cal revisar que els frens funcionin bé i s'aturin de seguida, i que les pastilles o sabates no estiguin massa gastades. Finalment, val la pena repassar que els cargols importants estiguin ben collats, com els del manillar, el seient i les rodes, perquè res no es mogui mentre vas. Si una reparació et sembla complicada, com ajustar bé els frens o el canvi de marxes, és millor portar la bici a un taller.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bicicleta",
+        "aliases": [
+            "Cuidar la bici",
+            "Reparar la bicicleta",
+            "Posar a punt la bici",
+            "Manteniment de la bicicleta"
+        ]
+    },
+    {
+        "titol": "Rodes i pneumàtics tubeless",
+        "tema": "Pneumàtics tubeless",
+        "resum": "Els pneumàtics són la part de goma que envolta la roda i toca el terra, i el seu dibuix amb relleus, anomenats tacs o gravat, serveix per millorar l'agafada i evacuar l'aigua o el fang. Tradicionalment, dins del pneumàtic hi havia una cambra d'aire (un tub de goma inflat) que era fàcil de punxar. El sistema tubeless funciona sense aquesta cambra: l'aire es queda directament entre el pneumàtic i la llanta, que han d'encaixar de manera molt estanca perquè no s'escapi. A més, sovint s'hi posa un líquid segellant a dins que, quan es produeix una punxada petita, omple el forat i el tapa gairebé de seguida, de manera que el conductor o ciclista pot continuar sense aturar-se. Per això els tubeless solen tenir menys punxades i permeten circular amb la pressió una mica més baixa, cosa que millora l'agafada i la comoditat. S'utilitzen molt en cotxes i, cada cop més, en bicicletes de muntanya i carretera.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Pneum%C3%A0tic",
+        "aliases": [
+            "pneumàtics sense cambra",
+            "rodes de cotxe",
+            "tubeless",
+            "neumàtics"
+        ]
+    },
+    {
+        "titol": "Equipament de seguretat per anar en BTT",
+        "tema": "Seguretat en BTT",
+        "resum": "Quan vas en bicicleta de muntanya (BTT), portar bon equipament de seguretat és clau per evitar lesions, perquè el terreny és irregular i les caigudes són habituals. La peça més important és el casc: a banda de protegir-te el cap, a l'Estat espanyol és obligatori per als menors de 16 anys i també fora de poblat (a les vies interurbanes), i en qualsevol cas sempre és molt recomanable dur-lo. Els guants protegeixen les mans si caus i milloren l'agafada al manillar, mentre que les ulleres et resguarden del sol, el vent, la pols i les branques. Les genolleres, i sovint també les colzeres, et protegeixen les articulacions, que són una de les zones que més pateix en una caiguda. Si practiques descens (BTT de baixada per pendents forts i tècnics), convé reforçar la protecció amb un casc integral, que cobreix també la barbeta i la cara, i amb proteccions més completes com armilles o petos de protecció que cobreixen esquena, pit i espatlles. En resum, com més exigent és la modalitat, més protecció necessites, però el casc i uns bons hàbits són la base per a tothom.",
+        "font": "Wikipedia (Ciclisme de muntanya)",
+        "url": "https://ca.wikipedia.org/wiki/Ciclisme_de_muntanya",
+        "aliases": [
+            "Seguretat amb bici de muntanya",
+            "Proteccions per fer mountain bike",
+            "Equipament BTT",
+            "Material de protecció en bici"
+        ]
+    },
+    {
+        "titol": "Tècnica bàsica i salts en BTT",
+        "tema": "BTT (tècnica)",
+        "resum": "Per anar amb bicicleta de muntanya (BTT) cal dominar primer la posició del cos: amb els pedals horitzontals, les cames i els colzes una mica flexionats i el cos relaxat, així la bici absorbeix els cops i tu hi vas equilibrat. Per frenar bé fes servir els dos frens de manera progressiva, sense estrebar de cop, i sobretot amb compte amb el fre del davant, que pot fer-te anar per damunt si l'estrenys massa en una baixada. Mirar endavant és clau: la mirada s'ha de fixar uns metres més enllà cap on vols anar, no a la roda, perquè la bici tendeix a seguir la teva vista. Per superar pedres i arrels, t'hi acostes a una velocitat constant, t'aixeques una mica del seient amb les cames com a esmorteïdor i alleugereixes la roda del davant aixecant-la lleugerament. Els salts senzills es comencen en desnivells petits, doblegant els braços i les cames per agafar i amortir l'impuls, i aterrant amb les dues rodes alhora o primer la del darrere. La seguretat és imprescindible: casc sempre ben cordat, guants i proteccions, frens i rodes revisats, i practicar de mica en mica en terrenys fàcils abans de provar coses difícils.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bicicleta_de_muntanya",
+        "aliases": [
+            "BTT",
+            "bici de muntanya",
+            "mountain bike",
+            "ciclisme de muntanya"
+        ]
+    },
+    {
+        "titol": "Bicis elèctriques de muntanya (e-MTB)",
+        "tema": "e-MTB",
+        "resum": "Les bicicletes elèctriques de muntanya, conegudes com a e-MTB (de l'anglès electric mountain bike), són bicicletes preparades per anar per camins i corriols que porten un motor i una bateria. El truc és que el motor no et porta sol com una moto: només et dona un cop de mà quan pedales, sobretot a les pujades, que és on costa més. A la majoria de països europeus la llei diu que aquesta ajuda s'atura quan arribes als 25 km/h, i a partir d'aquí has de continuar amb les teves cames. Per culpa del motor i, sobretot, de la bateria, una e-MTB pesa força més que una bici de muntanya normal: sovint uns quants quilos més (moltes ronden els 20-25 kg, força per sobre d'una bici de muntanya convencional). Això fa que sigui més fàcil pujar costes i fer rutes llargues sense acabar esgotat, però també que sigui més pesada de maniobrar i que s'hagi de carregar la bateria. En general permeten que més gent gaudeixi de la muntanya, encara que cal respectar els camins i la natura per on es circula.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bicicleta_el%C3%A8ctrica",
+        "aliases": [
+            "e-MTB",
+            "bici elèctrica de muntanya",
+            "mountain bike elèctrica",
+            "e-bike de muntanya"
+        ]
+    },
+    {
+        "titol": "On fer BTT a Catalunya",
+        "tema": "BTT a Catalunya",
+        "resum": "La bicicleta tot terreny, coneguda com a BTT o mountain bike, és una manera molt popular de gaudir de la natura a Catalunya, que té molts espais ideals per pedalar. A prop de Barcelona, el Parc de Collserola ofereix pistes i camins fàcils d'arribar amb transport públic, mentre que el Parc Natural del Montseny combina boscos i pujades més exigents. Als Pirineus i el Prepirineu hi ha rutes de muntanya amb paisatges espectaculars, i en alguns llocs fins i tot hi ha centres o estacions de BTT amb itineraris senyalitzats per a diferents nivells. Quan surts a pedalar és important triar rutes adequades a la teva experiència i anar sempre amb casc i amb una bici en bon estat. També cal respectar la natura: no llençar deixalles, no fer soroll innecessari i no sortir dels camins marcats per no fer malbé la vegetació. Finalment, recorda que els camins són compartits, així que has de reduir la velocitat i ser amable amb els excursionistes i altres persones que també en gaudeixen.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Bicicleta_de_muntanya",
+        "aliases": [
+            "mountain bike",
+            "bici de muntanya",
+            "ciclisme de muntanya",
+            "MTB"
+        ]
+    }
+]

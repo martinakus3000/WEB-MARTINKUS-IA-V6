@@ -1,0 +1,444 @@
+[
+    {
+        "titol": "El Nether: la dimensió infernal de Minecraft",
+        "tema": "El Nether",
+        "resum": "El Nether és una dimensió perillosa de Minecraft que sembla un món infernal ple de roca vermellosa i llacs de lava. Per arribar-hi has de construir un portal amb blocs d'obsidiana i encendre'l amb un encenedor. Allà dins hi pots trobar fortaleses, unes construccions fosques on apareixen els blaze, uns enemics voladors que llancen boles de foc. Per l'aire hi suren els ghast, criatures grans i blanques que també disparen boles de foc explosives des de lluny. És un lloc molt arriscat per la lava, les caigudes i els monstres, però els jugadors hi van perquè conté materials i objectes que no es troben enlloc més.",
+        "font": "Minecraft Wiki",
+        "url": "https://minecraft.wiki/w/The_Nether",
+        "aliases": [
+            "el infern de Minecraft",
+            "el Nether",
+            "la dimensió de la lava",
+            "el món del portal"
+        ]
+    },
+    {
+        "titol": "The End i l'Ender Dragon de Minecraft",
+        "tema": "The End (Minecraft)",
+        "resum": "The End és una de les dimensions del videojoc Minecraft: un seguit d'illes fosques que suren al buit, fetes d'una pedra clara anomenada endstone. Per arribar-hi has de construir un portal especial col·locant ulls d'ender (que es fan combinant perles d'ender amb pols de blaze) en un marc que es troba en una estructura subterrània anomenada fortalesa. A l'illa principal hi viu el cap final del joc, l'Ender Dragon, un drac enorme i negre que vola al voltant d'unes torres altes d'obsidiana. A dalt d'aquestes torres hi ha uns cristalls que curen el drac, així que primer els has de destruir abans de poder vèncer-lo. Quan derrotes l'Ender Dragon apareix un portal de tornada i surten els crèdits del joc, però pots seguir explorant les illes exteriors de l'End i trobar-hi ciutats de l'End, on viuen molts endermen.",
+        "font": "Minecraft Wiki",
+        "url": "https://minecraft.wiki/w/The_End",
+        "aliases": [
+            "l'End",
+            "el drac final",
+            "Ender Dragon",
+            "la dimensió final"
+        ]
+    },
+    {
+        "titol": "La redstone de Minecraft",
+        "tema": "Redstone",
+        "resum": "La redstone és una pols vermella que s'aconsegueix picant un mineral especial al fons de les coves de Minecraft, i serveix per fer una mena d'electricitat dins del joc. Quan poses pols de redstone per terra, crea camins que transporten un \"senyal\" que pot encendre o apagar coses, igual que un cable. Amb palanques, polsadors i plaques de pressió pots activar aquest senyal, i amb peces com els repetidors o els comparadors el pots controlar millor. També pots construir portes lògiques senzilles, que són trucs perquè una cosa només funcioni si es compleixen certes condicions (per exemple, només si s'activen dos botons alhora). Gràcies a la redstone la gent fa portes automàtiques, paranys, ascensors, llums, calculadores i fins i tot petites màquines molt enginyoses. És com tenir un joc de construir circuits dins del mateix Minecraft.",
+        "font": "Minecraft Wiki",
+        "url": "https://minecraft.wiki/w/Redstone_Dust",
+        "aliases": [
+            "redstone",
+            "pols vermella",
+            "circuits de Minecraft",
+            "cables vermells"
+        ]
+    },
+    {
+        "titol": "El Creeper de Minecraft",
+        "tema": "Creeper",
+        "resum": "El Creeper és una de les criatures més famoses del joc Minecraft. És de color verd, té una cara amb una expressió trista o enfadada i camina sobre quatre potes, però no té braços. El més perillós d'aquest mob és que s'apropa a tu en silenci i, quan ja és a prop, fa un xiulet i explota, destruint blocs i fent-te molt de mal. Una cosa curiosa és que el Creeper va néixer per casualitat: el creador del joc, en Markus Persson (conegut com a Notch), intentava fer un porc, però en programar el model va confondre les mides i li va sortir alt i estret per error, així que va decidir aprofitar-lo i convertir-lo en aquest enemic. Per protegir-te'n, pots atacar-lo de lluny amb un arc o tenir un gat a prop, perquè els Creepers els tenen por.",
+        "font": "Minecraft Wiki",
+        "url": "https://minecraft.wiki/w/Creeper",
+        "aliases": [
+            "el bitxo verd que explota",
+            "el monstre verd de Minecraft",
+            "Creeper",
+            "el que peta"
+        ]
+    },
+    {
+        "titol": "L'Enderman, el mob alt que es teletransporta",
+        "tema": "Enderman",
+        "resum": "L'Enderman és una de les criatures de Minecraft: és molt alt i prim, completament negre i té uns ulls de color lila o rosa que brillen. Pot teletransportar-se en un instant d'un lloc a un altre, així que costa molt atrapar-lo. També és capaç d'agafar alguns blocs del terreny i moure'ls cap a un altre lloc. Normalment és tranquil i passa de tu, però si el mires directament als ulls s'enfada i t'ataca, per això molts jugadors prefereixen no mirar-lo. Viu sobretot a l'End, una dimensió fosca i estranya del joc, encara que de nit també en pots trobar al món normal.",
+        "font": "Minecraft Wiki",
+        "url": "https://minecraft.wiki/w/Enderman",
+        "aliases": [
+            "Enderman",
+            "l'home negre alt del Minecraft",
+            "el mob que es teletransporta",
+            "el bitxo de l'End"
+        ]
+    },
+    {
+        "titol": "Els aldeans i el comerç a Minecraft",
+        "tema": "Aldeans i comerç",
+        "resum": "A Minecraft, els aldeans són personatges que viuen en pobles i amb qui pots comerciar. Molts tenen un ofici, com ara granger, bibliotecari, ferrer, carnisser o clergue, i ho saps perquè s'asseuen davant d'un bloc especial anomenat lloc de treball (per exemple, una taula de cartografia o un faristol). Per comerciar amb ells fas servir maragdes, que són com la moneda del joc: de vegades els dones maragdes a canvi d'objectes i de vegades els dones coses, com blat o carbó, i ells et donen maragdes. A canvi pots aconseguir eines, armadures, llibres encantats, menjar i altres objectes útils. Com més comercies amb un aldeà, més puja el seu nivell i millors ofertes desbloqueja. Vés amb compte, perquè si fa de nit i no estan protegits, els zombis poden atacar el poble i convertir els aldeans en zombis.",
+        "font": "Minecraft Wiki",
+        "url": "https://minecraft.wiki/w/Villager",
+        "aliases": [
+            "villagers",
+            "aldeanos",
+            "comerciar a Minecraft",
+            "pobles de Minecraft"
+        ]
+    },
+    {
+        "titol": "Els encantaments a Minecraft",
+        "tema": "Encantaments Minecraft",
+        "resum": "A Minecraft, encantar vol dir donar poders especials a les teves eines, armes i armadura perquè siguin molt millors. Per fer-ho fas servir una taula d'encantaments. Si poses prestatgeries al voltant de la taula, podràs desbloquejar els encantaments més potents; a més, hi poses llapislàtzuli i punts d'experiència per pagar el cost. Per exemple, pots encantar un pic perquè trenqui blocs més de pressa, una espasa perquè faci més mal, o una armadura perquè et protegeixi millor. Una altra manera d'aconseguir-los és amb llibres encantats, que trobes o compres, i després els ajuntes amb un objecte a l'enclusa. Com més experiència tinguis, més bons solen ser els encantaments que pots aconseguir.",
+        "font": "Minecraft Wiki",
+        "url": "https://minecraft.wiki/w/Enchanting",
+        "aliases": [
+            "encantar",
+            "enchanting",
+            "taula d'encantaments",
+            "llibres encantats"
+        ]
+    },
+    {
+        "titol": "Diamants i mineria a Minecraft",
+        "tema": "Diamants Minecraft",
+        "resum": "A Minecraft, els diamants són un dels minerals més valuosos i només els trobaràs ben avall, dins de les coves o excavant cap al fons del món. En les versions actuals del joc apareixen sobretot a partir d'unes profunditats molt baixes, prop del nivell de la roca mare, i en solen sortir més com més avall vas. Una cosa molt important és que no els pots agafar amb un pic de fusta ni de pedra: necessites com a mínim un pic de ferro, perquè amb una eina més fluixa el bloc es trenca i no recull res. Amb els diamants pots fabricar algunes de les millors armadures, espases i eines del joc, que duren molt i són molt resistents. També serveixen per crear objectes especials, com la taula d'encanteris, i per millorar equipament a l'enclusa.",
+        "font": "Minecraft Wiki",
+        "url": "https://minecraft.wiki/w/Diamond_Ore",
+        "aliases": [
+            "diamants",
+            "minerar a Minecraft",
+            "buscar diamants",
+            "minar al Minecraft"
+        ]
+    },
+    {
+        "titol": "Els mods de Minecraft i Modrinth",
+        "tema": "Mods de Minecraft",
+        "resum": "Un mod és un afegit que altres jugadors creen per canviar o ampliar el joc de Minecraft, com posar animals nous, eines especials o coses divertides que el joc no porta de sèrie. Perquè aquests mods funcionin necessites un programa especial que els fa anar; els dos més coneguts es diuen Forge i Fabric, i cadascun té els seus mods. Modrinth és una pàgina web on pots buscar i descarregar mods de manera fàcil i ordenada, i et diu si cada mod és per a Forge o per a Fabric. Així no has d'anar buscant pertot arreu i pots veure si el mod va amb la teva versió de Minecraft. Una cosa important: cal demanar ajuda a un adult per instal·lar-los i baixar-los sempre de llocs de confiança com Modrinth, perquè així evites virus i problemes. Amb els mods el teu Minecraft es pot convertir en un joc gairebé nou cada vegada.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Minecraft",
+        "aliases": [
+            "mods",
+            "modificacions de Minecraft",
+            "Forge i Fabric",
+            "afegits per al Minecraft"
+        ]
+    },
+    {
+        "titol": "Minecraft: en Notch i Mojang",
+        "tema": "Creador de Minecraft",
+        "resum": "Minecraft és un videojoc de blocs on pots construir gairebé qualsevol cosa, explorar mons enormes i sobreviure als perills de la nit. El va crear un programador suec anomenat Markus Persson, més conegut pel seu sobrenom \"Notch\". Va començar a fer el joc l'any 2009 i, després de millorar-lo molt amb l'ajuda de més gent, en va treure la versió completa el 2011. Per fer-lo, en Notch i els seus companys van fundar una empresa que es deia Mojang. El joc va tenir tant d'èxit que l'any 2014 la gran empresa d'ordinadors Microsoft va comprar Mojang per molts diners, i des de llavors és qui s'encarrega de Minecraft.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Minecraft",
+        "aliases": [
+            "Minecraft",
+            "Notch",
+            "el joc dels blocs",
+            "Mojang"
+        ]
+    },
+    {
+        "titol": "Minecraft: Java vs Bedrock",
+        "tema": "Minecraft Java i Bedrock",
+        "resum": "Minecraft té dues versions principals que es juguen una mica diferent. La Java Edition només funciona en ordinadors (Windows, Mac i Linux) i és famosa perquè s'hi poden instal·lar molts mods, que són afegits fets per jugadors per canviar o ampliar el joc. La Bedrock Edition funciona en moltes plataformes, com consoles, mòbils, tauletes i també Windows, i en lloc de mods sol fer servir continguts de la botiga oficial dins del joc. Una diferència important és el joc creuat: amb Bedrock pots jugar amb amics encara que tinguin un aparell diferent del teu, mentre que amb Java normalment només pots jugar amb gent que també tingui Java. Les dues versions comparteixen la mateixa idea de construir i explorar amb blocs, però tenen petites diferències en com funcionen algunes coses per dins.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Minecraft",
+        "aliases": [
+            "Java vs Bedrock",
+            "minecraft java",
+            "minecraft bedrock",
+            "versions de minecraft"
+        ]
+    },
+    {
+        "titol": "LEGO: peces que encaixen sempre",
+        "tema": "LEGO",
+        "resum": "LEGO és una empresa de joguines de Dinamarca, fundada al poble de Billund. El nom ve de les paraules daneses \"leg godt\", que volen dir \"juga bé\". Les peces són uns blocs de plàstic dur (un material anomenat ABS) que tenen uns botonets a dalt i forats a sota, de manera que es poden enganxar i desenganxar fàcilment. El secret és que estan fets amb molta precisió i sempre encaixen igual: per això una peça d'avui pot unir-se amb una peça feta fa moltíssims anys. Aquest sistema d'encaix tan ben pensat existeix des de mitjan segle XX i és el que et deixa construir cotxes, castells o el que t'imaginis i després desmuntar-ho per tornar a començar.",
+        "font": "Viquipèdia (català)",
+        "url": "https://ca.wikipedia.org/wiki/Lego",
+        "aliases": [
+            "Lego",
+            "blocs de construcció",
+            "peces de muntar",
+            "construccions de plàstic"
+        ]
+    },
+    {
+        "titol": "LEGO Technic: construeix màquines de veritat",
+        "tema": "LEGO Technic",
+        "resum": "LEGO Technic és una línia especial de LEGO pensada per construir models mecànics que de debò es mouen, com cotxes, grues o excavadores. La gran diferència amb el LEGO normal és que, en comptes d'unir només peces amb els botonets de dalt, fa servir barres amb forats, eixos llargs i petites peces anomenades passadors per connectar-ho tot pels costats. Així pots muntar engranatges que giren i transmeten la força d'una roda a una altra, igual que dins d'una màquina real. Alguns sets fins i tot porten motors que funcionen amb piles per moure el model sense empènyer-lo amb la mà. Mentre el LEGO clàssic serveix sobretot per fer cases o figures, el Technic et deixa entendre com funcionen les màquines per dins. És com jugar i aprendre una mica d'enginyeria al mateix temps.",
+        "font": "Web oficial de LEGO (LEGO.com)",
+        "url": "https://www.lego.com/es-es/themes/technic",
+        "aliases": [
+            "Lego Technic",
+            "Technic",
+            "Lego de motors",
+            "Lego d'engranatges"
+        ]
+    },
+    {
+        "titol": "LEGO Mindstorms: construeix i programa robots",
+        "tema": "Robòtica amb LEGO",
+        "resum": "LEGO Mindstorms és una línia de kits de la marca LEGO que et permet construir els teus propis robots i fer-los funcionar de veritat. A part de les peces normals, porta motors per fer moure rodes i braços, i sensors que serveixen perquè el robot \"noti\" coses, com ara la distància a una paret, els colors o la llum. Un cop tens el robot muntat, el connectes a un ordinador o una tauleta i el programes: això vol dir donar-li ordres pas a pas, com ara \"avança fins que toquis un obstacle i després gira\". Així aprens robòtica i programació tot jugant, provant idees i corregint els errors quan el robot no fa el que esperaves. La línia Mindstorms va tenir diverses versions al llarg dels anys i és molt coneguda a escoles i clubs de robòtica, encara que LEGO també té altres productes semblants per aprendre a programar.",
+        "font": "Viquipèdia (Wikipedia en català)",
+        "url": "https://ca.wikipedia.org/wiki/Lego_Mindstorms",
+        "aliases": [
+            "robots de LEGO",
+            "LEGO de robòtica",
+            "Mindstorms",
+            "kits de robots LEGO"
+        ]
+    },
+    {
+        "titol": "Stop motion amb LEGO: pel·lícules foto a foto",
+        "tema": "Brickfilms LEGO",
+        "resum": "Un brickfilm és una pel·lícula feta amb figures i peces de LEGO usant la tècnica de l'stop motion. La idea és senzilla: col·loques els ninots, fas una foto, els mous una miqueta, fas una altra foto, i així moltes vegades seguides. Quan després ajuntes totes aquestes fotos i les passes de pressa, sembla que els personatges es mouen sols, com per art de màgia. Normalment fan falta moltes imatges per a cada segon de vídeo, així que una escena curta pot demanar centenars de fotos i molta paciència. Per fer-ho a casa només et cal un mòbil o una càmera, un trespeus o un suport perquè no es mogui, bona llum i un programa senzill per muntar les fotos i afegir-hi veus o música. És una manera molt divertida de convertir les teves construccions de LEGO en històries de veritat.",
+        "font": "Viquipèdia (català)",
+        "url": "https://ca.wikipedia.org/wiki/Stop_motion",
+        "aliases": [
+            "brickfilm",
+            "pel·lícules de LEGO",
+            "stop motion",
+            "animació foto a foto"
+        ]
+    },
+    {
+        "titol": "La Raspberry Pi 5: un ordinador de butxaca",
+        "tema": "Raspberry Pi 5",
+        "resum": "La Raspberry Pi 5 és un ordinador sencer però molt petit, de la mida d'una targeta de crèdit, que va sortir l'any 2023. Tot i ser tan menut, pots connectar-hi una pantalla, un teclat i un ratolí i fer-lo servir com un ordinador normal per navegar per Internet o escriure. Normalment funciona amb Linux, un sistema operatiu gratuït, i és ideal per aprendre a programar amb llenguatges com Python o Scratch. El que el fa especial és que té unes potetes metàl·liques (uns connectors anomenats pins GPIO) on pots endollar llums, sensors o motors per fer projectes d'electrònica. Amb una Raspberry Pi la gent construeix robots, consoles de videojocs antics, estacions meteorològiques i molts altres invents divertits. Va ser creada per una fundació del Regne Unit amb la idea d'ajudar nens i joves a aprendre informàtica d'una manera pràctica.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Raspberry_Pi",
+        "aliases": [
+            "Raspberry Pi",
+            "Raspberry",
+            "mini ordinador",
+            "Pi 5"
+        ]
+    },
+    {
+        "titol": "Arduino: la placa per crear coses",
+        "tema": "Arduino",
+        "resum": "Arduino és una petita placa electrònica que pots programar des de l'ordinador per fer-li fer el que tu vulguis. A la placa hi pots connectar coses com llums LED, motors petits, brunzidors i sensors que detecten la llum, la temperatura, la distància o si algú toca un botó. Tu li escrius unes instruccions (un programa) i la placa les segueix una a una, per exemple: encén el LED quan està fosc, o fes sonar un so quan algú s'acosta. Per programar-la s'utilitza un programa gratuït a l'ordinador i un llenguatge basat en C++, que de mica en mica vas aprenent. Amb Arduino la gent construeix tota mena de projectes divertits, com robots, semàfors, jocs o llums que canvien de color. És molt popular a les escoles i entre aficionats perquè és barat i les seves idees són obertes perquè tothom pugui aprendre'n i compartir-les.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Arduino",
+        "aliases": [
+            "placa programable",
+            "Arduino UNO",
+            "placa per a robots",
+            "microcontrolador"
+        ]
+    },
+    {
+        "titol": "Python: el llenguatge per començar a programar",
+        "tema": "Python",
+        "resum": "Python és un llenguatge de programació, és a dir, una manera d'escriure instruccions perquè l'ordinador faci coses. Molta gent el recomana per començar perquè és fàcil de llegir: les ordres s'assemblen bastant a l'anglès senzill, així que costa menys entendre què fa cada línia. Amb Python pots fer moltes coses diferents, com crear petits programes (anomenats scripts) que automatitzen tasques avorrides, construir pàgines web o jugar amb dades. També és molt popular en el món de la intel·ligència artificial, perquè té moltes eines preparades per ensenyar als ordinadors a reconèixer imatges o a entendre paraules. El va crear el programador Guido van Rossum cap a començaments dels anys noranta, i el nom ve d'un grup de còmics britànic que li agradava, no de la serp. Avui el fan servir des de nens que aprenen a programar fins a grans empreses de tot el món.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Python",
+        "aliases": [
+            "Python",
+            "programar amb Python",
+            "codi Python",
+            "llenguatge Python"
+        ]
+    },
+    {
+        "titol": "Scratch: programar amb blocs de colors",
+        "tema": "Scratch",
+        "resum": "Scratch és una manera de programar pensada especialment per a nens i nenes. En lloc d'escriure codi amb lletres i símbols difícils, arrossegues amb el ratolí uns blocs de colors que encaixen com peces d'un trencaclosques, i així li dius a l'ordinador què ha de fer. El va crear un grup d'investigadors del MIT Media Lab, un centre famós dels Estats Units, i es pot fer servir de manera gratuïta. Amb Scratch pots crear els teus propis jocs, animacions i històries interactives, i fer que personatges, anomenats sprites, es moguin, parlin o canviïn quan passa alguna cosa. A més, pots compartir els teus projectes per internet perquè altres persones els provin. És una manera divertida d'aprendre a pensar com un programador mentre crees coses teves.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Scratch_(llenguatge_de_programaci%C3%B3)",
+        "aliases": [
+            "Scratch",
+            "programació amb blocs",
+            "fer jocs amb l'ordinador",
+            "scratch.mit.edu"
+        ]
+    },
+    {
+        "titol": "Què és un algorisme",
+        "tema": "Algorisme",
+        "resum": "Un algorisme és una sèrie de passos ordenats que serveixen per resoldre un problema o fer una tasca. És com una recepta de cuina: si vols fer un entrepà, segueixes uns passos en ordre (agafa el pa, posa-hi el formatge, tanca'l) i al final tens el resultat. La gràcia és que els passos han de ser clars i estar ben ordenats, perquè si te'n saltes un o els fas al revés, potser no et surt bé. En informàtica, els programes i les aplicacions funcionen gràcies a algorismes: són les instruccions que diuen a l'ordinador exactament què ha de fer pas a pas. Així, quan un cercador troba el que busques o un videojoc reacciona al que fas, hi ha un algorisme treballant al darrere.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Algorisme",
+        "aliases": [
+            "algoritme",
+            "passos per resoldre un problema",
+            "recepta d'ordinador",
+            "instruccions"
+        ]
+    },
+    {
+        "titol": "Què és la intel·ligència artificial?",
+        "tema": "Intel·ligència artificial",
+        "resum": "La intel·ligència artificial, o IA, són programes d'ordinador que aprenen a fer coses mirant molts exemples, en comptes que algú els digui pas a pas tot el que han de fer. Per exemple, si li ensenyes moltíssimes fotos de gats, després aprèn a reconèixer un gat en una foto nova que no havia vist mai. Això és diferent dels programes antics \"de regles\", on una persona escrivia totes les ordres a mà, una per una. Programes com ChatGPT funcionen així: han llegit moltíssim text i per això poden respondre preguntes o escriure històries. És important recordar que no és màgia ni pensa com una persona: només busca patrons en les dades, i de vegades s'equivoca, així que sempre convé comprovar el que diu.",
+        "font": "Viquipèdia (Wikipedia en català)",
+        "url": "https://ca.wikipedia.org/wiki/Intel·ligència_artificial",
+        "aliases": [
+            "IA",
+            "intel·ligència artificial",
+            "robots intel·ligents",
+            "ordinadors que pensen"
+        ]
+    },
+    {
+        "titol": "Què hi ha dins d'un ordinador",
+        "tema": "Parts de l'ordinador",
+        "resum": "Dins d'un ordinador hi ha unes quantes peces que treballen juntes com un equip. El processador, també anomenat CPU, és com el cervell: fa tots els càlculs i pren les decisions a molta velocitat. La memòria RAM és com una taula de treball on l'ordinador guarda de manera temporal allò que està fent en aquell moment, però s'esborra quan apaguem l'aparell. El disc dur o el disc SSD és com un armari o una motxilla on es guarden per molt de temps els jocs, les fotos i els programes, encara que apaguem l'ordinador. Els discs SSD no tenen peces que es mouen i solen ser més ràpids que els discs durs antics. Així, el processador pensa, la RAM recorda les coses del moment i el disc ho desa tot per a després.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Ordinador",
+        "aliases": [
+            "parts de l'ordinador",
+            "el cervell de l'ordinador",
+            "què hi ha dins del PC",
+            "components de l'ordinador"
+        ]
+    },
+    {
+        "titol": "Linux i la Raspberry Pi",
+        "tema": "Linux i Raspberry Pi",
+        "resum": "Linux és un sistema operatiu, és a dir, el programa principal que fa funcionar un ordinador, igual que ho fan el Windows o el macOS. La gran diferència és que Linux és lliure i gratuït: qualsevol persona el pot fer servir, copiar i fins i tot mirar com està fet per dins. La Raspberry Pi és un ordinador molt petitó i barat, de la mida d'una targeta, i normalment funciona amb una versió de Linux que es diu Raspberry Pi OS. Amb ella pots fer servir el terminal, una finestra on escrius ordres amb text per dir-li a l'ordinador què ha de fer, en comptes de clicar amb el ratolí. Molta gent l'utilitza per aprendre a programar, per fer experiments i robots, o per construir coses divertides com una consola de videojocs casolana o un petit servidor.",
+        "font": "Viquipèdia (ca.wikipedia.org)",
+        "url": "https://ca.wikipedia.org/wiki/Raspberry_Pi",
+        "aliases": [
+            "Linux",
+            "Raspberry Pi OS",
+            "sistema operatiu de la raspberry",
+            "linux a la raspberry"
+        ]
+    },
+    {
+        "titol": "El kendama: l'habilitat japonesa de la bola i el pal",
+        "tema": "Kendama",
+        "resum": "El kendama és una joguina d'habilitat feta de fusta que ve del Japó. Té un mànec amb un pic punxegut i tres tasses de mides diferents, i a part hi ha una bola amb un foradet, lligada al mànec amb un cordill. El joc consisteix a fer saltar la bola amb el cordill i agafar-la dins d'una tassa o clavar-la pel foradet al pic, cosa que sembla fàcil però costa molt i necessita molta pràctica. Hi ha jugadors que aprenen trucs molt difícils i fins i tot es fan competicions de kendama. Encara que la versió que coneixem ve del Japó, joguines semblants de bola i tassa existeixen des de fa segles en altres llocs del món.",
+        "font": "Viquipèdia (Wikipedia en català)",
+        "url": "https://ca.wikipedia.org/wiki/Kendama",
+        "aliases": [
+            "kendama",
+            "joc de la bola i el pal",
+            "bola amb cordill",
+            "joguina japonesa de fusta"
+        ]
+    },
+    {
+        "titol": "Trucs bàsics de kendama",
+        "tema": "Kendama",
+        "resum": "La kendama és una joguina d'habilitat japonesa: una bola lligada amb un cordill a un mànec de fusta. El mànec té una creu amb dues copes (una de gran i una de petita, una a cada costat), una tercera copa a la part de baix i una punta a dalt. El truc més famós és el \"spike\", que consisteix a clavar la punta dins del forat de la bola; per fer-ho, deixes caure la bola, dobleges una mica els genolls i, quan puja, hi acostes la punta amb suavitat. El \"big cup\" és atrapar la bola dins de la copa gran fent servir aquest mateix moviment de genolls per amortir-la sense que reboti. L'\"around the world\" és més difícil: fas pujar la bola i la vas atrapant a les diferents copes una darrere l'altra i, al final, la claves a la punta per acabar el truc. El secret per millorar és doblegar els genolls per moure tot el cos amunt i avall, no només el braç, i sobretot practicar molt amb paciència, perquè al principi és normal fallar moltes vegades.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Kendama",
+        "aliases": [
+            "trucs de kendama",
+            "fer trucs de kendama",
+            "spike kendama",
+            "trucs de la kendama"
+        ]
+    },
+    {
+        "titol": "La cartomàgia: màgia amb cartes",
+        "tema": "Cartomàgia",
+        "resum": "La cartomàgia és la branca de la màgia que fa servir una baralla de cartes per crear jocs i sorpreses, com endevinar quina carta has triat o fer que aparegui on no toca. Encara que sembli increïble, no hi ha cap poder real ni res màgic de veritat: tot són trucs basats en l'habilitat de les mans, en distreure l'atenció del públic i en barreges ben pensades. Els mags entrenen molt els dits per controlar les cartes sense que ningú s'adoni del que fan. Per això la clau és practicar moltíssim, una vegada i una altra, fins que el moviment surt natural i ningú nota el secret. Si t'agrada, pots començar amb trucs senzills i anar millorant a poc a poc, com qualsevol altra destresa.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Cartom%C3%A0gia",
+        "aliases": [
+            "cartomàgia",
+            "màgia amb cartes",
+            "jocs de mans amb cartes",
+            "il·lusionisme amb baralla"
+        ]
+    },
+    {
+        "titol": "Primers trucs de màgia amb cartes",
+        "tema": "Màgia amb cartes",
+        "resum": "Fer màgia amb cartes és més fàcil del que sembla si tens paciència i practiques molt. El secret d'un bon truc no és tenir mans superràpides, sinó la distracció: mentre el públic mira una cosa, tu fas la part important sense que se n'adonin. Per començar, tria un truc senzill i repeteix-lo moltes vegades davant del mirall, així veus exactament el que veuen els altres i pots amagar bé el moviment. Una regla d'or dels mags és no explicar mai com es fa el truc ni repetir-lo dues vegades seguides, perquè així el públic no descobreix el secret. Sobretot, parla amb seguretat i diverteix-te, perquè una bona actuació val tant com el truc mateix. Amb constància, aviat sorprendràs els teus amics i la teva família.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Cartomàgia",
+        "aliases": [
+            "primers trucs de cartes",
+            "com fer trucs de cartes",
+            "aprendre trucs de cartes",
+            "trucs de cartes fàcils"
+        ]
+    },
+    {
+        "titol": "Mags i il·lusionisme: l'art d'enganyar la vista",
+        "tema": "Il·lusionisme i grans mags",
+        "resum": "L'il·lusionisme, també anomenat màgia, és un art de l'espectacle on un artista sembla fer coses impossibles, com fer desaparèixer objectes o endevinar una carta. En realitat no hi ha cap poder sobrenatural: el mag fa servir trucs, habilitat amb les mans, miralls i sobretot enganya la nostra vista i la nostra atenció perquè mirem on ell vol. Un dels mags més famosos de la història va ser Harry Houdini, conegut sobretot per l'escapisme, és a dir, escapar-se de cadenes, manilles i caixes tancades. Més modern és David Copperfield, famós per grans il·lusions en escenari que deixen el públic bocabadat. Encara que sapiguem que tot és un truc, costa molt descobrir com ho fan, i això és justament el que fa la màgia tan divertida.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Il·lusionisme",
+        "aliases": [
+            "màgia",
+            "trucs de mags",
+            "prestidigitació",
+            "escapisme"
+        ]
+    },
+    {
+        "titol": "YouTube: la plataforma per a creadors de vídeos",
+        "tema": "YouTube per a creadors",
+        "resum": "YouTube és una plataforma d'Internet on qualsevol persona pot mirar vídeos i també penjar-ne de seus de manera gratuïta. Per compartir els teus vídeos has de crear un canal, que és com el teu espai personal: hi puges el que graves i la gent que t'agrada el que fas s'hi pot subscriure per no perdre's res. La gent que es dedica a crear vídeos s'anomena youtubers, i n'hi ha que parlen de videojocs, de ciència, de cuina o del que els agrada. Per fer-ho bé cal preparar bé els vídeos, tenir idees i, sobretot, molta constància, perquè els canals creixen a poc a poc amb el temps. Una cosa important: per tenir un compte propi normalment cal una edat mínima, així que els més petits ho fan amb el permís i l'ajuda d'un adult. Crear contingut pot ser molt divertit, però el més important és passar-s'ho bé i ser respectuós amb els altres.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/YouTube",
+        "aliases": [
+            "YouTube",
+            "fer de youtuber",
+            "penjar vídeos",
+            "canal de YouTube"
+        ]
+    },
+    {
+        "titol": "L'edició de vídeo amb CapCut i altres",
+        "tema": "Edició de vídeo",
+        "resum": "Editar un vídeo vol dir agafar els trossos que has gravat i ordenar-los perquè s'entengui bé i sigui divertit de mirar. Primer es tallen els clips per treure les parts que no vols i deixar només les bones, i s'enganxen un darrere l'altre amb transicions, que són els efectes que fan que un tros passi a l'altre de manera suau. Després pots afegir música de fons, sons i subtítols (el text que apareix a la pantalla), que ajuden molt quan algú mira el vídeo sense so. Un programa molt conegut entre els joves és el CapCut, perquè és fàcil i funciona al mòbil, però n'hi ha molts altres com l'editor de TikTok, l'InShot o programes d'ordinador més complets. El més important no és el programa, sinó tenir una idea clara del que vols explicar i no abusar dels efectes. I recorda que per fer servir aquestes apps sol haver-hi una edat mínima, així que val la pena demanar permís a casa.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Edici%C3%B3_de_v%C3%ADdeo",
+        "aliases": [
+            "editar vídeos",
+            "muntar vídeos",
+            "CapCut",
+            "fer vídeos per a TikTok"
+        ]
+    },
+    {
+        "titol": "Grava les teves partides amb OBS",
+        "tema": "Gravar pantalla amb OBS",
+        "resum": "OBS Studio és un programa gratuït que serveix per gravar el que passa a la teva pantalla mentre jugues, o fins i tot per fer directes a internet. Funciona afegint \"fonts\", que són les coses que vols que es vegin: la imatge del joc, una càmera web o el so del micròfon perquè la gent et senti explicar la partida. Quan ho tens tot a punt, només has de prémer el botó de gravar i OBS guarda un vídeo al teu ordinador. Després pots editar aquest vídeo i, si vols, penjar-lo a una plataforma com YouTube per compartir-lo. És una bona idea demanar permís a un adult abans de gravar la teva veu o penjar res a internet, i recorda que gravar partides pot anar una mica lent en ordinadors poc potents.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/OBS_Studio",
+        "aliases": [
+            "OBS",
+            "gravar gameplay",
+            "fer directes",
+            "gravar la pantalla"
+        ]
+    },
+    {
+        "titol": "Com fer un bon vídeo de gameplay",
+        "tema": "Vídeos de gameplay",
+        "resum": "Un vídeo de gameplay és aquell on graves la pantalla mentre jugues a un videojoc i ho expliques o ho comentes. Perquè surti bé, comença amb una introducció curta que digui de què va el vídeo, així la gent es queda mirant des del primer segon. Cuida molt l'àudio: que la teva veu se senti clara i no quedi tapada per la música ni pels sorolls del joc, perquè un so dolent fa que molta gent marxi. Després, amb l'edició, talla les parts avorrides i deixa només els moments més divertits o emocionants perquè el vídeo sigui dinàmic. Finalment, prepara una miniatura atractiva (la imatge petita que es veu abans de fer clic) i un títol curt i clar que expliqui què trobaràs, sense enganyar amb coses que no surten al vídeo. I recorda demanar sempre permís als pares abans de penjar res a internet.",
+        "font": "Viquipèdia (Vídeo en línia / YouTube)",
+        "url": "https://ca.wikipedia.org/wiki/YouTube",
+        "aliases": [
+            "fer vídeos de jocs",
+            "ser youtuber de gaming",
+            "gravar partides",
+            "vídeos de YouTube de videojocs"
+        ]
+    },
+    {
+        "titol": "Roblox: jugar i crear jocs",
+        "tema": "Roblox",
+        "resum": "Roblox és una plataforma en línia on pots jugar a milions de jocs diferents, però amb una particularitat molt xula: la majoria d'aquests jocs els han creat altres usuaris com tu, i no una sola empresa. Dins de Roblox pots controlar un personatge, explorar mons i jugar amb amics de tot el món. Si en lloc de només jugar et ve de gust crear els teus propis jocs, ho pots fer amb una eina gratuïta que es diu Roblox Studio, on dissenyes els escenaris i fins i tot pots programar com funcionen les coses. La plataforma té una moneda virtual anomenada Robux, que serveix per comprar coses dins dels jocs, com roba o accessoris per al teu personatge. Com que hi ha gent de totes les edats, és important jugar amb seny i tenir cura amb qui parles i amb el que compres.",
+        "font": "Viquipèdia",
+        "url": "https://ca.wikipedia.org/wiki/Roblox",
+        "aliases": [
+            "Roblocs",
+            "el Roblox",
+            "Roblox Studio",
+            "Robux"
+        ]
+    },
+    {
+        "titol": "Els biomes de Minecraft",
+        "tema": "Biomes de Minecraft",
+        "resum": "A Minecraft, el món està dividit en zones diferents que es diuen biomes, i cadascuna té el seu propi paisatge, clima, plantes, animals i blocs. Per exemple, al bosc hi trobes molts arbres i animals com vaques o ovelles; al desert tot és sorra i cactus, i pràcticament no plou mai; a la jungla hi ha arbres altíssims i lianes; i a les zones de neu tot queda glaçat i ple de gel. També hi ha oceans plens d'aigua amb peixos i altres criatures, coves fosques i fins i tot biomes molt estranys com el Nether o l'End. Cada biome sol tenir mobs (criatures) i blocs especials que no veuràs enlloc més, així que explorar-los és una de les coses més divertides del joc. Si vols saber exactament quins biomes hi ha, val la pena mirar la wiki oficial, perquè el joc s'actualitza i de vegades n'afegeixen de nous.",
+        "font": "Minecraft Wiki (oficial)",
+        "url": "https://minecraft.wiki/w/Biome",
+        "aliases": [
+            "biomes",
+            "zones de Minecraft",
+            "tipus de mons",
+            "paisatges de Minecraft"
+        ]
+    }
+]

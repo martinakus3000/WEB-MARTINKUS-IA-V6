@@ -1,0 +1,251 @@
+{
+  "actualitzat": "2026-06-24",
+  "gaming": {
+    "criteri": "Mitjana geomètrica d'FPS a 1440p Ultra, resolució nativa i sense DLSS, FSR, XeSS ni generació de fotogrames.",
+    "font": "Tom's Hardware GPU Benchmarks Hierarchy 2026",
+    "url": "https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",
+    "raster_1440p_generacio_actual": [
+      {
+        "posicio": 1,
+        "model": "NVIDIA GeForce RTX 5090",
+        "curt": "RTX 5090",
+        "vram": "32 GB GDDR7",
+        "fps": 167.3,
+        "index": 100.0,
+        "aliases": ["geforce rtx 5090", "rtx5090"]
+      },
+      {
+        "posicio": 2,
+        "model": "NVIDIA GeForce RTX 5080",
+        "curt": "RTX 5080",
+        "vram": "16 GB GDDR7",
+        "fps": 128.3,
+        "index": 76.7,
+        "aliases": ["geforce rtx 5080", "rtx5080"]
+      },
+      {
+        "posicio": 3,
+        "model": "NVIDIA GeForce RTX 5070 Ti",
+        "curt": "RTX 5070 Ti",
+        "vram": "16 GB GDDR7",
+        "fps": 116.8,
+        "index": 69.8,
+        "aliases": ["geforce rtx 5070 ti", "rtx5070ti"]
+      },
+      {
+        "posicio": 4,
+        "model": "AMD Radeon RX 9070 XT",
+        "curt": "RX 9070 XT",
+        "vram": "16 GB GDDR6",
+        "fps": 116.5,
+        "index": 69.7,
+        "aliases": ["radeon rx 9070 xt", "rx9070xt"]
+      },
+      {
+        "posicio": 5,
+        "model": "AMD Radeon RX 9070",
+        "curt": "RX 9070",
+        "vram": "16 GB GDDR6",
+        "fps": 104.0,
+        "index": 62.1,
+        "aliases": ["radeon rx 9070", "rx9070"]
+      },
+      {
+        "posicio": 6,
+        "model": "NVIDIA GeForce RTX 5070",
+        "curt": "RTX 5070",
+        "vram": "12 GB GDDR7",
+        "fps": 96.4,
+        "index": 57.6,
+        "aliases": ["geforce rtx 5070", "rtx5070"]
+      },
+      {
+        "posicio": 7,
+        "model": "AMD Radeon RX 9070 GRE",
+        "curt": "RX 9070 GRE",
+        "vram": "12 GB GDDR6",
+        "fps": 86.6,
+        "index": 51.8,
+        "aliases": ["radeon rx 9070 gre", "rx9070gre"]
+      },
+      {
+        "posicio": 8,
+        "model": "NVIDIA GeForce RTX 5060 Ti 16GB",
+        "curt": "RTX 5060 Ti 16GB",
+        "vram": "16 GB GDDR7",
+        "fps": 73.4,
+        "index": 43.9,
+        "aliases": ["geforce rtx 5060 ti 16gb", "rtx 5060 ti 16 gb", "rtx5060ti16gb"]
+      },
+      {
+        "posicio": 9,
+        "model": "NVIDIA GeForce RTX 5060 Ti 8GB",
+        "curt": "RTX 5060 Ti 8GB",
+        "vram": "8 GB GDDR7",
+        "fps": 68.6,
+        "index": 41.0,
+        "aliases": ["geforce rtx 5060 ti 8gb", "rtx 5060 ti 8 gb", "rtx5060ti8gb"]
+      },
+      {
+        "posicio": 10,
+        "model": "AMD Radeon RX 9060 XT 16GB",
+        "curt": "RX 9060 XT 16GB",
+        "vram": "16 GB GDDR6",
+        "fps": 67.3,
+        "index": 40.2,
+        "aliases": ["radeon rx 9060 xt 16gb", "rx 9060 xt 16 gb", "rx9060xt16gb"]
+      },
+      {
+        "posicio": 11,
+        "model": "AMD Radeon RX 9060 XT 8GB",
+        "curt": "RX 9060 XT 8GB",
+        "vram": "8 GB GDDR6",
+        "fps": 62.5,
+        "index": 37.3,
+        "aliases": ["radeon rx 9060 xt 8gb", "rx 9060 xt 8 gb", "rx9060xt8gb"]
+      },
+      {
+        "posicio": 12,
+        "model": "NVIDIA GeForce RTX 5060",
+        "curt": "RTX 5060",
+        "vram": "8 GB GDDR7",
+        "fps": 59.8,
+        "index": 35.8,
+        "aliases": ["geforce rtx 5060", "rtx5060"]
+      },
+      {
+        "posicio": 13,
+        "model": "Intel Arc B580",
+        "curt": "Arc B580",
+        "vram": "12 GB GDDR6",
+        "fps": 50.7,
+        "index": 30.3,
+        "aliases": ["intel arc b580", "arcb580"]
+      },
+      {
+        "posicio": 14,
+        "model": "NVIDIA GeForce RTX 5050",
+        "curt": "RTX 5050",
+        "vram": "8 GB GDDR6",
+        "fps": 45.2,
+        "index": 27.1,
+        "aliases": ["geforce rtx 5050", "rtx5050"]
+      },
+      {
+        "posicio": 15,
+        "model": "Intel Arc B570",
+        "curt": "Arc B570",
+        "vram": "10 GB GDDR6",
+        "fps": 44.3,
+        "index": 26.5,
+        "aliases": ["intel arc b570", "arcb570"]
+      }
+    ],
+    "ray_tracing_1440p_top": [
+      {"posicio": 1, "model": "NVIDIA GeForce RTX 5090", "curt": "RTX 5090", "fps": 100.8, "index": 100.0},
+      {"posicio": 2, "model": "NVIDIA GeForce RTX 4090", "curt": "RTX 4090", "fps": 87.7, "index": 87.0},
+      {"posicio": 3, "model": "NVIDIA GeForce RTX 5080", "curt": "RTX 5080", "fps": 74.0, "index": 73.4},
+      {"posicio": 4, "model": "NVIDIA GeForce RTX 4080 Super", "curt": "RTX 4080 Super", "fps": 69.5, "index": 68.9},
+      {"posicio": 5, "model": "NVIDIA GeForce RTX 4080", "curt": "RTX 4080", "fps": 68.4, "index": 67.8},
+      {"posicio": 6, "model": "NVIDIA GeForce RTX 5070 Ti", "curt": "RTX 5070 Ti", "fps": 66.2, "index": 65.7},
+      {"posicio": 7, "model": "NVIDIA GeForce RTX 4070 Ti Super", "curt": "RTX 4070 Ti Super", "fps": 60.0, "index": 59.5},
+      {"posicio": 8, "model": "AMD Radeon RX 9070 XT", "curt": "RX 9070 XT", "fps": 55.5, "index": 55.1},
+      {"posicio": 9, "model": "NVIDIA GeForce RTX 4070 Ti", "curt": "RTX 4070 Ti", "fps": 55.3, "index": 54.8},
+      {"posicio": 10, "model": "NVIDIA GeForce RTX 3090 Ti", "curt": "RTX 3090 Ti", "fps": 52.2, "index": 51.8},
+      {"posicio": 11, "model": "NVIDIA GeForce RTX 5070", "curt": "RTX 5070", "fps": 51.5, "index": 51.1},
+      {"posicio": 12, "model": "AMD Radeon RX 7900 XTX", "curt": "RX 7900 XTX", "fps": 50.5, "index": 50.1}
+    ],
+    "recomanacions": {
+      "1080p": "RX 9060 XT 8GB o RTX 5060 si prioritzes rendiment per euro; 16 GB és preferible si vols més marge de VRAM.",
+      "1440p": "RX 9070 per rasterització i valor; RTX 5070 Ti si el ray tracing i DLSS pesen més.",
+      "4k": "RX 9070 XT és l'entrada més econòmica als 60 FPS natius segons la prova; RTX 5080 o RTX 5090 lideren amb ray tracing."
+    }
+  },
+  "ia": {
+    "avis": "No existeix un rànquing universal d'entrenament d'IA: canvia segons el model, la precisió, la memòria, el programari i el nombre de GPU.",
+    "workstation": [
+      {
+        "model": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition",
+        "curt": "RTX PRO 6000 Blackwell",
+        "estat": "Disponible",
+        "memoria": "96 GB GDDR7 ECC",
+        "dada_clau": "4.000 TOPS d'IA FP4 teòrics amb sparsity; 600 W",
+        "us": "Entrenament i fine-tuning local, LLM grans, ciència de dades i renderitzat professional.",
+        "url": "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-6000/",
+        "aliases": ["rtx pro 6000", "rtxpro6000", "pro 6000 blackwell"]
+      },
+      {
+        "model": "AMD Radeon AI PRO R9700",
+        "curt": "Radeon AI PRO R9700",
+        "estat": "Disponible",
+        "memoria": "32 GB GDDR6",
+        "dada_clau": "383 TFLOPS FP8 matrix densos; 300 W",
+        "us": "Desenvolupament, inferència i fine-tuning local amb ROCm; admet configuracions multi-GPU.",
+        "url": "https://www.amd.com/en/products/graphics/workstations/radeon-ai-pro/ai-9000-series/amd-radeon-ai-pro-r9700.html",
+        "aliases": ["radeon ai pro r9700", "ai pro r9700", "r9700"]
+      },
+      {
+        "model": "Intel Arc Pro B70",
+        "curt": "Arc Pro B70",
+        "estat": "Disponible (2026)",
+        "memoria": "32 GB GDDR6 ECC",
+        "dada_clau": "367 TOPS INT8 densos; 608 GB/s; fins a 290 W",
+        "us": "Models locals, inferència i desenvolupament d'IA amb oneAPI, OpenVINO i PyTorch XPU.",
+        "url": "https://www.intel.com/content/www/us/en/products/sku/245797/intel-arc-pro-b70-graphics/specifications.html",
+        "aliases": ["intel arc pro b70", "arc pro b70", "prob70"]
+      }
+    ],
+    "datacenter": [
+      {
+        "model": "NVIDIA Rubin GPU / Vera Rubin NVL72",
+        "curt": "NVIDIA Rubin",
+        "estat": "En producció i enviaments el 2026",
+        "memoria": "288 GB HBM4 per GPU, 22 TB/s",
+        "dada_clau": "17,5 PFLOPS FP8/FP6 densos per GPU; 72 GPU per rack NVL72 (xifres preliminars)",
+        "us": "Preentrenament, postentrenament i inferència de models gegants a escala de rack.",
+        "url": "https://www.nvidia.com/en-gb/data-center/vera-rubin-nvl72/",
+        "aliases": ["nvidia rubin", "vera rubin", "rubin nvl72", "rubin gpu"]
+      },
+      {
+        "model": "NVIDIA B300 Blackwell Ultra / GB300 NVL72",
+        "curt": "NVIDIA Blackwell Ultra B300",
+        "estat": "Disponible",
+        "memoria": "288 GB HBM3E per GPU",
+        "dada_clau": "20 TB de memòria GPU i 720 PFLOPS FP8/FP6 al rack GB300 NVL72",
+        "us": "Entrenament, postentrenament i IA de raonament en centres de dades.",
+        "url": "https://www.nvidia.com/en-us/data-center/gb300-nvl72/",
+        "aliases": ["nvidia b300", "blackwell ultra", "gb300", "gb300 nvl72"]
+      },
+      {
+        "model": "AMD Instinct MI350X / MI355X",
+        "curt": "AMD Instinct MI350 Series",
+        "estat": "Disponible",
+        "memoria": "288 GB HBM3E per GPU, fins a 8 TB/s",
+        "dada_clau": "CDNA 4 amb FP4, FP6, FP8 i BF16; ROCm 7",
+        "us": "Entrenament i inferència generativa a gran escala, i HPC.",
+        "url": "https://www.amd.com/en/products/accelerators/instinct/mi350.html",
+        "aliases": ["amd instinct mi350", "instinct mi350", "mi350x", "mi355x", "mi350 series"]
+      },
+      {
+        "model": "AMD Instinct MI440X / MI455X i Helios",
+        "curt": "AMD Instinct MI400 Series",
+        "estat": "Anunciat; primers enviaments de GPU MI450 personalitzades previstos per a la segona meitat de 2026",
+        "memoria": "HBM4 a la MI455X; especificacions finals encara no publicades",
+        "dada_clau": "Helios combina GPU MI455X, CPU EPYC Venice i xarxa Pensando Vulcano",
+        "us": "Entrenament de models de bilions de paràmetres i infraestructura d'IA a escala de rack.",
+        "url": "https://www.amd.com/en/newsroom/press-releases/2026-1-5-amd-and-its-partners-share-their-vision-for-ai-ev.html",
+        "aliases": ["amd instinct mi400", "instinct mi400", "mi440x", "mi455x", "amd helios"]
+      },
+      {
+        "model": "Intel Gaudi 3",
+        "curt": "Intel Gaudi 3",
+        "estat": "Disponible",
+        "memoria": "128 GB HBM2E, 3,7 TB/s",
+        "dada_clau": "9,6 Tb/s de xarxa bidireccional integrada; fins a 900 W",
+        "us": "Accelerador dedicat a entrenament i inferència, escalable amb Ethernet estàndard.",
+        "url": "https://www.intel.com/content/www/us/en/products/details/processors/ai-accelerators/gaudi.html",
+        "aliases": ["intel gaudi 3", "gaudi3", "gaudi 3"]
+      }
+    ]
+  }
+}

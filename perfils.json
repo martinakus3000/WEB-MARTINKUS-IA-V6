@@ -1,0 +1,119 @@
+{
+    "marti": {
+        "nom": "Martí",
+        "genere": "noi",
+        "tracte": "bro",
+        "color_preferit": "groc",
+        "web": "https://martinakus.wordpress.com/",
+        "youtube": "www.youtube.com/@MARTINAKUSWORLD",
+        "li_agrada": [
+            "passar temps amb la família",
+            "passar temps amb els amics",
+            "anar a córrer per la muntanya",
+            "menjar macarrons de la seva iaia",
+            "menjar el menjar que fan els seus pares",
+            "veure pel·lícules i sèries d'acció",
+            "jugar a videojocs",
+            "Minecraft",
+            "tecnologia",
+            "LEGO",
+            "màgia amb cartes",
+            "kendama",
+            "programar",
+            "anar amb bici"
+        ],
+        "aniversari": "14 de març",
+        "ulls": "blaus",
+        "cabell": "marró fosc",
+        "roba_que_li_agrada": "xandall",
+        "marca_preferida": "Nike",
+        "web_germana": "https://elracodart.wordpress.com/",
+        "viatge_preferit": "Japó",
+        "gosses": [
+            "Sucra",
+            "Mel"
+        ],
+        "no_li_agrada": [
+            "la verdura",
+            "fer deures de mates",
+            "anar a l'escola"
+        ],
+        "legos": {
+            "coleccio": [
+                "LEGO de Mario",
+                "LEGO de Minecraft",
+                "drac petit",
+                "caravana",
+                "LEGO City",
+                "LEGO de l'espai",
+                "molts cotxes LEGO",
+                "robot motoritzat"
+            ],
+            "preferits": [
+                "Jeep Rubicon groc",
+                "LEGO de Mario",
+                "LEGO de l'espai",
+                "tots els altres LEGO"
+            ]
+        },
+        "sabates_preferides": [
+            "Adidas Campus 00s vermelles i blanques",
+            "Adidas Campus 00s beix i verdes",
+            "altres sabates que també li agraden"
+        ],
+        "pc": {
+            "nom_dispositiu": "PCMartinakus",
+            "processador": "AMD Ryzen 9 7900X 12-Core Processor 4.70 GHz",
+            "ram": "64 GB",
+            "sistema": "Windows 11 Pro",
+            "tipus_sistema": "64 bits, processador x64",
+            "versio_windows": "25H2",
+            "muntat_per": "el Martí i el seu oncle"
+        },
+        "dispositius": [
+            "iPhone 16 Pro",
+            "Nintendo Switch",
+            "PS4 Slim",
+            "Wii",
+            "JBL GO 4",
+            "consola retro R36S",
+            "Samsung Galaxy Tab A7 2020 de 10,4 polzades",
+            "Ender 3 V2 Neo",
+            "Raspberry Pi 5",
+            "portàtil BMAX per programar",
+            "bici Specialized Epic 8 Comp taronja"
+        ]
+    },
+    "claudia": {
+        "nom": "Clàudia",
+        "genere": "noia",
+        "tracte": "tia",
+        "edat": 10,
+        "color_preferit": "rosa",
+        "li_agrada": [
+            "manualitats",
+            "dibuixar i pintar",
+            "fer origami",
+            "crear coses amb paper i cartó",
+            "fer polseres",
+            "reciclar materials per fer art",
+            "decorar la seva habitació",
+            "inventar projectes creatius"
+        ],
+        "web": "https://elracodart.wordpress.com/",
+        "descripcio_web": "A El Racó d'Art fa vídeos fent manualitats i després els penja a la web perquè altra gent també les pugui fer."
+    },
+    "convidat": {
+        "nom": "Convidat",
+        "genere": "persona",
+        "tracte": "crack",
+        "color_preferit": "no especificat",
+        "li_agrada": [],
+        "descripcio": "Perfil genèric per quan algú altre fa servir la IA sense ser el Martí ni la Clàudia.",
+        "permisos": {
+            "pot_xatejar": true,
+            "pot_aprendre": true,
+            "pot_veure_dades_personals": false
+        }
+    }
+}
